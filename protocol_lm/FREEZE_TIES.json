@@ -1,0 +1,21 @@
+{
+ "written": "after v9_lm_ties_dev (development task only) and before any held-out file of the second run (v9_lm_swap) was opened; the hashes of the two configurations are those printed in the log of v9_lm_ties_dev",
+ "sha256": {
+  "lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "silent.py": "61fbbe5574164b657860787b6d6d4d0d04fc50021ff59bf8b8ada392f7dfd427",
+  "silent_analysis.py": "0ff1a2be34e92b2fff13b451a2878192975d99d18810731c5b3c86d1a5513c60",
+  "silent_lm.py": "5d328b20966a163d4eeaa17025af49886ccc1c629d8493173aa7620a77c1881d",
+  "menus.py": "0e7a437b55f3567c7d9fe55b54ce99659afcd90daaf5cfd26cb6ba12f9929d3d",
+  "menu_lm.py": "a7f66cd2a9cca70e1e7fdc0976101e4b4994882c92eff160a589ac5d92018faf",
+  "AMENDMENT_2.md": "267286b5e574167f5c986f4550ace2c2917cdd57a348afe1d6711c91774721bb",
+  "AMENDMENT_3.md": "96316f551be6b8bcd9cad9facc4da1526bf0e4ebd2ba03c57c5d4a44db3d97e7",
+  "config_ties.json": "618a10e81928e82765ccf3a31902adb9fbf69584e71fae14d94fd98df50bca28",
+  "config_menu.json": "c14f12442c1cd7eb9ca9f00acd0451e818fe961451d3d4419222f4258dbf222d"
+ },
+ "original_sha256": {
+  "designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4"
+ }
+}

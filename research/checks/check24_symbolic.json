@@ -1,0 +1,11 @@
+{
+ "g = 2 sinh H cosh c / S": true,
+ "f1(z) = sinh H sinh(z-c)/S on [0,1]": true,
+ "f2(1) for h<=2": true,
+ "f2(1) for h>=2": true,
+ "f2(h-c)": true,
+ "f2(h-c) factorised": true,
+ "  = sinh(H) sinh(h-3c)": true,
+ "f2(c)": true,
+ "all": true
+}

@@ -1,0 +1,23 @@
+{
+ "match": true,
+ "got_A": {
+  "n8_adapt_err_pct": 20.460290875269145,
+  "n8_fixed_err_pct": 20.460290875269145,
+  "n8_ties": 600
+ },
+ "got_B": {
+  "n8_mean_gain_pp": 0.8641485851459519,
+  "n8_adapt_err_pct": 23.98831633355389,
+  "n8_wins": 600
+ },
+ "expected_A": {
+  "n8_adapt_err_pct": 20.460290875269145,
+  "n8_fixed_err_pct": 20.460290875269145,
+  "n8_ties": 600
+ },
+ "expected_B": {
+  "n8_mean_gain_pp": 0.864148585145952,
+  "n8_adapt_err_pct": 23.98831633355389,
+  "n8_wins": 600
+ }
+}

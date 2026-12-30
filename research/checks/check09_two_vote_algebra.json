@@ -1,0 +1,28 @@
+{
+ "results": {
+  "L19.1 min(Tg,Ug) = Tg - D_+ (Tg>=Ug)": true,
+  "L19.1 min(Tg,Ug) = Ug - D_- (Tg>=Ug)": true,
+  "L19.1 min(Tg,Ug) = Tg - D_+ (Tg<Ug)": true,
+  "L19.1 min(Tg,Ug) = Ug - D_- (Tg<Ug)": true,
+  "L19.2 N->E garbling: r(1-delta)+p*delta = e at delta=(e-r)/(1-2r)": true,
+  "L19.2 E->N garbling: correct prob - 1/2 = (p-r)/2": true,
+  "one-step: rho* - 1 = ((p-r) - q(1-2e))/(r - qe)": true,
+  "one-step: lambda - rho* = q (r(1-e) - p e)/(r (r - qe))": true,
+  "L19.5 E-part of d(lambda/mu) = qe(lambda-1)": true,
+  "L19.5 vote part of d(lambda/mu) = p lambda/mu - r": true,
+  "L19.3(iii) (1-e)^2 - e^2 lam mu = e^2 mu (mu - lam)": true,
+  "Thm 3(e) mu = lambda^2 at e = r^2/a": true,
+  "Thm 3(e) alpha = p(p-r)/a": true,
+  "Thm 3(e) vote part p lam/mu - r = 0": true,
+  "Thm 3(e) d(lambda/mu) = q alpha / lambda": true,
+  "Thm 3(e) D_2(1,0) = p(p-r)/a^2 {q^2 pr + (2q-q^2) a - a^2}": true,
+  "Thm 3(e) D_2(1,-1) = (r/p) D_2(1,0)": true,
+  "Thm 3(e) q* = a/(1+sqrt(3pr)) is a root of the bracket": true,
+  "Thm 3(e) a/(1-sqrt(3pr)) is the other root": true,
+  "Thm 3(e) 1 - a = 2pr": true,
+  "Thm 3(e) (1-sqrt(3pr))(1+sqrt(3pr)) = a - pr": true,
+  "Thm 3(e) q+ > 1 for 0 < pr < 1/4 (3 > 4pr)": true,
+  "Thm 3(e) 1 - 2e = (p-r)/a on h = 2": true
+ },
+ "all_passed": true
+}

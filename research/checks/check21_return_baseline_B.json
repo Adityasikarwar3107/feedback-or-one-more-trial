@@ -1,0 +1,172 @@
+{
+ "check": "check21",
+ "family": "B",
+ "post_hoc": true,
+ "core_sha256": "679117e5badaa1df4a7079afd08a2fd4f3517c6fd21d28d409d4cab88c96ba3b",
+ "n_tasks": 600,
+ "K": 25,
+ "q": 0.05,
+ "max_abs_difference_from_saved_p_e": 0.0,
+ "by_n": {
+  "4": {
+   "mean_err_pct": {
+    "SUM": 27.360010245969452,
+    "ADAPT": 30.887449293453745,
+    "FIXED": 31.406335439258136,
+    "ALL_N": 32.66759049429376
+   },
+   "adapt_minus_sum_pp": 3.5274390474842874,
+   "ci95": [
+    3.464604848930885,
+    3.5903428435122464
+   ],
+   "min_pp": 2.4693565065872836,
+   "max_pp": 5.9975773464345545,
+   "sum_better": 600,
+   "ties": 0,
+   "adapt_better": 0,
+   "mean_E_slots": {
+    "ADAPT": 1.572181439706837,
+    "FIXED": 1.0
+   },
+   "mean_paired_episodes_if_batches_run_in_full": {
+    "ADAPT": 41.73235455296408,
+    "FIXED": 28.0
+   },
+   "mean_paired_episodes_if_only_finished_batches_count": {
+    "ADAPT": 4.39304535992671,
+    "FIXED": 4.25
+   },
+   "SUM_err_pct_at_ADAPT_mean_episodes": {
+    "mean_paired_episodes_if_batches_run_in_full": {
+     "episodes": 41,
+     "err_pct": 3.5307732644352714
+    },
+    "mean_paired_episodes_if_only_finished_batches_count": {
+     "episodes": 4,
+     "err_pct": 27.360010245969423
+    }
+   }
+  },
+  "6": {
+   "mean_err_pct": {
+    "SUM": 23.144204907882614,
+    "ADAPT": 27.019339592364734,
+    "FIXED": 27.728660139603516,
+    "ALL_N": 28.796353336762575
+   },
+   "adapt_minus_sum_pp": 3.8751346844821204,
+   "ci95": [
+    3.8221937961533414,
+    3.9268029146487415
+   ],
+   "min_pp": 2.850224641581389,
+   "max_pp": 5.490164120709482,
+   "sum_better": 600,
+   "ties": 0,
+   "adapt_better": 0,
+   "mean_E_slots": {
+    "ADAPT": 2.0672597305886318,
+    "FIXED": 1.0
+   },
+   "mean_paired_episodes_if_batches_run_in_full": {
+    "ADAPT": 55.61423353412716,
+    "FIXED": 30.0
+   },
+   "mean_paired_episodes_if_only_finished_batches_count": {
+    "ADAPT": 6.516814932647158,
+    "FIXED": 6.25
+   },
+   "SUM_err_pct_at_ADAPT_mean_episodes": {
+    "mean_paired_episodes_if_batches_run_in_full": {
+     "episodes": 55,
+     "err_pct": 1.9595006295117048
+    },
+    "mean_paired_episodes_if_only_finished_batches_count": {
+     "episodes": 6,
+     "err_pct": 23.144204907882592
+    }
+   }
+  },
+  "8": {
+   "mean_err_pct": {
+    "SUM": 19.937530145344947,
+    "ADAPT": 23.98831633355389,
+    "FIXED": 24.852464918699845,
+    "ALL_N": 25.774440337481973
+   },
+   "adapt_minus_sum_pp": 4.050786188208946,
+   "ci95": [
+    4.007709929650056,
+    4.094644592088681
+   ],
+   "min_pp": 3.079532060694362,
+   "max_pp": 5.175425342577265,
+   "sum_better": 600,
+   "ties": 0,
+   "adapt_better": 0,
+   "mean_E_slots": {
+    "ADAPT": 2.9816088917836625,
+    "FIXED": 1.0
+   },
+   "mean_paired_episodes_if_batches_run_in_full": {
+    "ADAPT": 79.5586134028079,
+    "FIXED": 32.0
+   },
+   "mean_paired_episodes_if_only_finished_batches_count": {
+    "ADAPT": 8.745402222945916,
+    "FIXED": 8.25
+   },
+   "SUM_err_pct_at_ADAPT_mean_episodes": {
+    "mean_paired_episodes_if_batches_run_in_full": {
+     "episodes": 79,
+     "err_pct": 0.7732527555260384
+    },
+    "mean_paired_episodes_if_only_finished_batches_count": {
+     "episodes": 8,
+     "err_pct": 19.93753014534493
+    }
+   }
+  },
+  "12": {
+   "mean_err_pct": {
+    "SUM": 15.280292536799688,
+    "ADAPT": 19.57897955373796,
+    "FIXED": 20.483958871747397,
+    "ALL_N": 21.198459984282934
+   },
+   "adapt_minus_sum_pp": 4.298687016938271,
+   "ci95": [
+    4.2678956039726295,
+    4.329673847244329
+   ],
+   "min_pp": 3.33893291164565,
+   "max_pp": 5.008639145429782,
+   "sum_better": 600,
+   "ties": 0,
+   "adapt_better": 0,
+   "mean_E_slots": {
+    "ADAPT": 5.585056809326729,
+    "FIXED": 1.0
+   },
+   "mean_paired_episodes_if_batches_run_in_full": {
+    "ADAPT": 146.0413634238415,
+    "FIXED": 36.0
+   },
+   "mean_paired_episodes_if_only_finished_batches_count": {
+    "ADAPT": 13.396264202331682,
+    "FIXED": 12.25
+   },
+   "SUM_err_pct_at_ADAPT_mean_episodes": {
+    "mean_paired_episodes_if_batches_run_in_full": {
+     "episodes": 146,
+     "err_pct": 0.07583099383653437
+    },
+    "mean_paired_episodes_if_only_finished_batches_count": {
+     "episodes": 13,
+     "err_pct": 14.364415205002443
+    }
+   }
+  }
+ }
+}

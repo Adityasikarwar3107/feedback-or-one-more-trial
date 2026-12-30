@@ -1,0 +1,21 @@
+{
+ "mode": "bellman",
+ "seed": 2,
+ "triples": 997,
+ "checks": {
+  "B1": 0,
+  "B2": 0,
+  "B3": 0,
+  "B4": 0,
+  "B5": 7976
+ },
+ "failures": {
+  "B1": 0,
+  "B2": 0,
+  "B3": 0,
+  "B4": 0,
+  "B5": 0
+ },
+ "ties_predicted_by_half_vote": 1856,
+ "strict_predicted_at_low_h": 2295
+}

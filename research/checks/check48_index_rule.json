@@ -1,0 +1,63 @@
+{
+ "identities": {
+  "draws": 20000,
+  "by backward induction": 2000,
+  "garblings": 12977,
+  "break-even leads": 9752
+ },
+ "exact": {
+  "menus": 900,
+  "3 instruments": 461,
+  "more than two matter, even n": 262,
+  "   change of the last trial alone does not help": 17,
+  "4 instruments": 305,
+  "two instruments suffice": 499,
+  "on the border": 114,
+  "   feedback never helps": 268,
+  "5 instruments": 134,
+  "more than two matter, odd n": 134,
+  "   feedback helps, even n": 85,
+  "   n trials of instrument 1 are optimal": 23,
+  "no smaller error": 5
+ },
+ "long": {
+  "menus": 574,
+  "comparisons": 5356,
+  "no gain": 2438,
+  "n trials of instrument 1 optimal": 309,
+  "gain, even n": 1548,
+  "gain, odd n": 1061,
+  "smallest_relative_gain": 9.023993840885752e-08
+ },
+ "sizes": {
+  "two suffice, never": {
+   "menus": 310,
+   "median": 6.938893903907228e-16,
+   "ninetieth": 5.551115123125783e-15,
+   "largest": 1.1102230246251565e-14,
+   "additional_trials": {
+    "0": 310
+   }
+  },
+  "two suffice, helps": {
+   "menus": 541,
+   "median": 0.07775539306640739,
+   "ninetieth": 0.6930507851254958,
+   "largest": 1.5961505339466582,
+   "additional_trials": {
+    "1": 525,
+    "2": 16
+   }
+  },
+  "all three matter": {
+   "menus": 2688,
+   "median": 0.16847623039561288,
+   "ninetieth": 0.7139404070673958,
+   "largest": 2.6860023928533234,
+   "additional_trials": {
+    "1": 2618,
+    "2": 70
+   }
+  }
+ }
+}

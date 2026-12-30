@@ -1,0 +1,120 @@
+{"part": 0, "nparts": 2, "tset": [1500, 400], "device": "cuda", "torch": "2.11.0+cu130", "cuda": "13.0", "gpu": "Tesla T4", "python": "3.13.16", "platform": "Linux-6.18.55+-x86_64-with-glibc2.39", "budget_s": 38623.2972202301, "batch": {"400": 64, "1500": 4}, "skip": 0, "rel_tol": 1e-10, "exact_t": 20, "rows_selected": 58265, "rows_selected_by_T": {"1500": 1123, "400": 57142}, "crc_match_selected": 58265}
+self-check ok: True [{"e": 1.106194382758754e-09, "T": 84, "device": "cuda", "cells": 7056, "zero": 3486, "float_underflow_cells": 38, "max_abs_diff": 7.702231525643331e-16, "ok": true}]
+controls flagged 32/32, exactly confirmed 32
+rows 80/58265 flags 0 elapsed 745s
+rows 160/58265 flags 0 elapsed 1465s
+rows 240/58265 flags 0 elapsed 2186s
+rows 320/58265 flags 0 elapsed 2907s
+rows 400/58265 flags 0 elapsed 3628s
+rows 480/58265 flags 0 elapsed 4347s
+rows 560/58265 flags 0 elapsed 5068s
+rows 640/58265 flags 0 elapsed 5788s
+rows 720/58265 flags 0 elapsed 6508s
+rows 800/58265 flags 0 elapsed 7228s
+rows 880/58265 flags 0 elapsed 7948s
+rows 960/58265 flags 0 elapsed 8668s
+rows 1040/58265 flags 0 elapsed 9388s
+rows 1120/58265 flags 0 elapsed 10110s
+rows 1123/58265 flags 0 elapsed 10137s
+rows 1315/58265 flags 0 elapsed 10172s
+rows 2595/58265 flags 0 elapsed 10408s
+rows 3875/58265 flags 0 elapsed 10644s
+rows 5155/58265 flags 0 elapsed 10880s
+rows 6435/58265 flags 0 elapsed 11116s
+rows 7715/58265 flags 0 elapsed 11352s
+rows 8995/58265 flags 0 elapsed 11587s
+rows 10275/58265 flags 0 elapsed 11823s
+rows 11555/58265 flags 0 elapsed 12059s
+rows 12835/58265 flags 0 elapsed 12295s
+rows 14115/58265 flags 0 elapsed 12531s
+rows 15395/58265 flags 0 elapsed 12767s
+rows 16675/58265 flags 0 elapsed 13002s
+rows 17955/58265 flags 0 elapsed 13238s
+rows 19235/58265 flags 0 elapsed 13474s
+rows 20515/58265 flags 0 elapsed 13710s
+rows 21795/58265 flags 0 elapsed 13946s
+rows 23075/58265 flags 0 elapsed 14182s
+rows 24355/58265 flags 0 elapsed 14417s
+rows 25635/58265 flags 0 elapsed 14653s
+rows 26915/58265 flags 0 elapsed 14888s
+rows 28195/58265 flags 0 elapsed 15124s
+rows 29475/58265 flags 0 elapsed 15359s
+rows 30755/58265 flags 0 elapsed 15595s
+rows 32035/58265 flags 0 elapsed 15831s
+rows 33315/58265 flags 0 elapsed 16067s
+rows 34595/58265 flags 0 elapsed 16303s
+rows 35875/58265 flags 0 elapsed 16539s
+rows 37155/58265 flags 0 elapsed 16775s
+rows 38435/58265 flags 0 elapsed 17010s
+rows 39715/58265 flags 0 elapsed 17246s
+rows 40995/58265 flags 0 elapsed 17482s
+rows 42275/58265 flags 0 elapsed 17717s
+rows 43555/58265 flags 0 elapsed 17953s
+rows 44835/58265 flags 0 elapsed 18188s
+rows 46115/58265 flags 0 elapsed 18424s
+rows 47395/58265 flags 0 elapsed 18660s
+rows 48675/58265 flags 0 elapsed 18896s
+rows 49955/58265 flags 0 elapsed 19132s
+rows 51235/58265 flags 0 elapsed 19368s
+rows 52515/58265 flags 0 elapsed 19604s
+rows 53795/58265 flags 0 elapsed 19840s
+rows 55075/58265 flags 0 elapsed 20075s
+rows 56355/58265 flags 0 elapsed 20311s
+rows 57635/58265 flags 0 elapsed 20547s
+{
+ "part": 0,
+ "nparts": 2,
+ "tset": [
+  1500,
+  400
+ ],
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "Tesla T4",
+ "python": "3.13.16",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "budget_s": 38623.2972202301,
+ "batch": {
+  "400": 64,
+  "1500": 4
+ },
+ "skip": 0,
+ "rel_tol": 1e-10,
+ "exact_t": 20,
+ "rows_selected": 58265,
+ "rows_selected_by_T": {
+  "1500": 1123,
+  "400": 57142
+ },
+ "crc_match_selected": 58265,
+ "controls": {
+  "n": 32,
+  "flagged": 32,
+  "exact_confirmed": 32
+ },
+ "draws": 58265,
+ "draws_by_T": {
+  "1500": 1123,
+  "400": 57142
+ },
+ "flags": 0,
+ "exact_counterexamples": 0,
+ "cleared_exactly": 0,
+ "unresolved": 0,
+ "rationalised_fail": 0,
+ "zero_cells": 5822464350,
+ "judged_cells": 5847005650,
+ "checked_cells": 11669470000,
+ "orig_underflow_cells": 0,
+ "worst_rel": 0.0,
+ "min_log_scale": -10846.343157581441,
+ "seconds_by_T": {
+  "1500": 10112.0,
+  "400": 10525.8
+ },
+ "errors": [],
+ "completed": true,
+ "seconds": 20663.4,
+ "gpu_peak_mem_gb": 3.08
+}

@@ -1,0 +1,11 @@
+{
+ "p_hat": 0.5907108706845211,
+ "e_bar": 0.2437288023775858,
+ "q": 0.2,
+ "dev_power_sd_pp": 6.526412682887176e-15,
+ "projected_half_width_pp": 5.222217768474712e-16,
+ "n_test": 600,
+ "dev_power_mean_pp": 1.457167719820518e-15,
+ "seconds": 2.56,
+ "core_sha256": "03f94f882b6042e1aaae90521eac6fc81156647775bf1e91ad3f1b9ecd279e8b"
+}

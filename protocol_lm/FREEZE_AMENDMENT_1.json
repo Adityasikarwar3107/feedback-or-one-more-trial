@@ -1,0 +1,8 @@
+{
+ "written": "while the data-collection run was still running and before any of its outputs had been opened",
+ "sha256": {
+  "AMENDMENT_1.md": "9d412221cb6a2a8bb581f6a3f3b334a6146964b04228ce78d7c26e4f598e385e",
+  "last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "test_last_two.py": "06d7a83e15601fd69e93a8afecd9ef4c6daf4dd7f0e88d8ee2d381141ef4a47c"
+ }
+}

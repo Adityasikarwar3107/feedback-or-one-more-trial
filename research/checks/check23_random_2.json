@@ -1,0 +1,11 @@
+{
+ "seed": 2,
+ "triples_with_C2": 2753,
+ "h_below_2": 1138,
+ "explicit_region": 1243,
+ "equivalence_failures": 0,
+ "closed_form_failures": 0,
+ "outside_C1_C3": 0,
+ "negative_values_at_t3_to_t5": 0,
+ "examples": []
+}

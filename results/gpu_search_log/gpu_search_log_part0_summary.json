@@ -1,0 +1,158 @@
+{
+ "part": 0,
+ "nparts": 2,
+ "tset": [
+  1500,
+  400
+ ],
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "Tesla T4",
+ "python": "3.13.16",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "budget_s": 38623.2972202301,
+ "batch": {
+  "400": 64,
+  "1500": 4
+ },
+ "skip": 0,
+ "rel_tol": 1e-10,
+ "exact_t": 20,
+ "rows_selected": 58265,
+ "rows_selected_by_T": {
+  "1500": 1123,
+  "400": 57142
+ },
+ "crc_match_selected": 58265,
+ "self_check": {
+  "float_agree": [
+   {
+    "kind": "random",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "random",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "random",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "random",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "boundary",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "boundary",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "c3band",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "c3band",
+    "worst_float": 0.0,
+    "worst_log": 0.0,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "control",
+    "worst_float": -0.6917960243809563,
+    "worst_log": -0.691796024380957,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "control",
+    "worst_float": -0.0218030464781155,
+    "worst_log": -0.02180304647811572,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "control",
+    "worst_float": -0.6563046993623576,
+    "worst_log": -0.6563046993623596,
+    "float_underflow": 0,
+    "ok": true
+   },
+   {
+    "kind": "control",
+    "worst_float": -0.010000000000004198,
+    "worst_log": -0.010000000000004084,
+    "float_underflow": 11,
+    "ok": true
+   }
+  ],
+  "mp_agree": [
+   {
+    "e": 1.106194382758754e-09,
+    "T": 84,
+    "device": "cuda",
+    "cells": 7056,
+    "zero": 3486,
+    "float_underflow_cells": 38,
+    "max_abs_diff": 7.702231525643331e-16,
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "controls": {
+  "n": 32,
+  "flagged": 32,
+  "exact_confirmed": 32
+ },
+ "draws": 58265,
+ "draws_by_T": {
+  "1500": 1123,
+  "400": 57142
+ },
+ "flags": 0,
+ "exact_counterexamples": 0,
+ "cleared_exactly": 0,
+ "unresolved": 0,
+ "rationalised_fail": 0,
+ "zero_cells": 5822464350,
+ "judged_cells": 5847005650,
+ "checked_cells": 11669470000,
+ "orig_underflow_cells": 0,
+ "worst_rel": 0.0,
+ "min_log_scale": -10846.343157581441,
+ "seconds_by_T": {
+  "1500": 10112.0,
+  "400": 10525.8
+ },
+ "errors": [],
+ "completed": true,
+ "seconds": 20663.4,
+ "gpu_peak_mem_gb": 3.08
+}

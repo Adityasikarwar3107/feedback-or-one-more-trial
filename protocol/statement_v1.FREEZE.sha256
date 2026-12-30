@@ -1,0 +1,5 @@
+# FREEZE of statement v1 and evaluator, written BEFORE the held-out grid was evaluated
+e1754460243d8f51742da3778e80411b694cbca660faa7b54fdecdaffe154383 *statement_v1.py
+4db3ab36ee6b7d9b247e506268cc350576e195ee78928e9ecffca85571353be8 *evaluate_statement.py
+c44ee1f18620ac5e11d796cf119c04863a6f46b75b0e0cb9aa2d062c25e0cb24 *heldout_threshold_grid.py
+ddd1fce27942a1f75382899724d414f52d3a864684848b898b7a1572348fb869 *heldout_threshold_grid.csv

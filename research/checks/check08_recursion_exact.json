@@ -1,0 +1,173 @@
+{
+ "seed": "0x1352964",
+ "n_random_triples": 1500,
+ "checks": {
+  "C3-band triples constructed": {
+   "n": 150,
+   "failures": 0
+  },
+  "C3-band: L19.4 certificate equivalence": {
+   "n": 1200,
+   "failures": 0
+  },
+  "C3-band: gain at every even n >= 4": {
+   "n": 450,
+   "failures": 0
+  },
+  "C3-band: gain at odd n with n > (h+1)/(h-1)": {
+   "n": 300,
+   "failures": 0
+  },
+  "C3-band: no gain for n <= 3 (C1 and C2 hold)": {
+   "n": 450,
+   "failures": 0
+  },
+  "L19.1 recursion equals Bellman advantage": {
+   "n": 367500,
+   "failures": 0
+  },
+  "L19.1 reflection D_t(-i,-j) = D_t(i,j)/x": {
+   "n": 367500,
+   "failures": 0
+  },
+  "L19.2 dominance: all-dominant schedule attains the adaptive optimum": {
+   "n": 5250,
+   "failures": 0
+  },
+  "L19.2 garbling E->N has accuracy p": {
+   "n": 375,
+   "failures": 0
+  },
+  "L19.2 garbling N->E has flag error e": {
+   "n": 375,
+   "failures": 0
+  },
+  "L19.3 other fixed schedules are strictly worse": {
+   "n": 37500,
+   "failures": 0
+  },
+  "L19.4 E^{n-1}N optimal iff certificate cells >= 0": {
+   "n": 10500,
+   "failures": 0
+  },
+  "L19.5 D_1(1,-1) < 0 only if h < 2 (mu < lam^2)": {
+   "n": 715,
+   "failures": 0
+  },
+  "L19.5 D_1(1,-1) = qe(lam-1) - (p lam/mu - r)_+": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 D_1(1,0) = q alpha > 0": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 D_1(1,j) = 0 for j>=1 and j<=-2": {
+   "n": 12000,
+   "failures": 0
+  },
+  "L19.5 D_2(0,0) = 0": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 D_2(1,j) >= 0 for j >= 1": {
+   "n": 6000,
+   "failures": 0
+  },
+  "L19.5 D_2(2,0) >= 0": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 D_3(1,0) >= 0": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 d(lam^3) >= 0 (the printed \">\" is corrected to \">=\")": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 formula D_2(1,-1)": {
+   "n": 1500,
+   "failures": 0
+  },
+  "L19.5 formula D_2(1,0)": {
+   "n": 1500,
+   "failures": 0
+  },
+  "Methods: C2 iff q >= {ep^2-(1-e)r^2}/{e(1-e)(p-r)}": {
+   "n": 1500,
+   "failures": 0
+  },
+  "Thm 3(c) n = 3 classification": {
+   "n": 1500,
+   "failures": 0
+  },
+  "Thm 3(c) n = 4 classification": {
+   "n": 1500,
+   "failures": 0
+  },
+  "Thm 3(c) no gain for n <= 2": {
+   "n": 3000,
+   "failures": 0
+  },
+  "Thm 3(d) gain at every even n >= 4": {
+   "n": 2136,
+   "failures": 0
+  },
+  "Thm 3(d) gain at odd n >= 5 with n > (h+1)/(h-1)": {
+   "n": 1150,
+   "failures": 0
+  },
+  "Thm 3(e) C1-C3 iff q >= q* on h = 2": {
+   "n": 503,
+   "failures": 0
+  },
+  "Thm 3(e) D_2(1,-1) = (r/p) D_2(1,0) on h = 2": {
+   "n": 503,
+   "failures": 0
+  },
+  "Thm 3(e) bracket form of D_2(1,0)": {
+   "n": 503,
+   "failures": 0
+  },
+  "binding: C2 fails only if h < 2": {
+   "n": 715,
+   "failures": 0
+  },
+  "binding: C3 fails only if 1 < h < 3": {
+   "n": 657,
+   "failures": 0
+  },
+  "one-step: 1 < rho* < lambda": {
+   "n": 1500,
+   "failures": 0
+  },
+  "one-step: D_1 = d(x)": {
+   "n": 121500,
+   "failures": 0
+  },
+  "one-step: d<0 iff rho<rho*": {
+   "n": 121500,
+   "failures": 0
+  },
+  "proof of 3(c): D_3(0,0) <= 0": {
+   "n": 1500,
+   "failures": 0
+  },
+  "proof of 3(c): N^3 optimal iff D_2(1,0) <= 0 and h <= 2": {
+   "n": 1500,
+   "failures": 0
+  },
+  "setting: 1 < lambda < mu": {
+   "n": 1500,
+   "failures": 0
+  },
+  "setting: q < 1 in the non-dominated regime": {
+   "n": 1500,
+   "failures": 0
+  }
+ },
+ "failure_examples": {},
+ "all_passed": true,
+ "seconds": 77.6
+}

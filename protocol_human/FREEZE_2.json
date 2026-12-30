@@ -1,0 +1,17 @@
+{
+ "state": "no individual rating of either data set compared or summarised",
+ "sha256": {
+  "PROTOCOL.md": "d9518ce9c6c5cbfd3e1ec01a72946362824c7821c8d8035ae840a52d7360dac6",
+  "CORRECTION_1.md": "2c4b09a68bc932d5b1470e9c1aa3564d3185411152a90abb6918c5100362979d",
+  "human_verdicts.py": "1cb73f624293f8a7212eeda0a2100132387b49f8cb391c5dde2c52f067f1db95",
+  "test_human_verdicts.py": "0551edd84edecefd3848863e201b4b2a741efe6660f1d5d857d6e61e91586718",
+  "lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267"
+ },
+ "original_sha256": {
+  "human_verdicts.py": "b22ab09072bd5e020f16daf43015c3cef17135d676134800876c14735b49b456",
+  "designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4"
+ }
+}

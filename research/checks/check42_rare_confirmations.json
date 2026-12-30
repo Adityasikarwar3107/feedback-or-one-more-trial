@@ -1,0 +1,41 @@
+{
+ "table": [
+  {
+   "p": 0.6,
+   "simple": 6.8e-05,
+   "proved": 0.0032,
+   "cubed": 0.4,
+   "limit": 0.9582,
+   "limit_of_the_next": 1.0004
+  },
+  {
+   "p": 0.7,
+   "simple": 0.00116,
+   "proved": 0.029,
+   "cubed": 0.453,
+   "limit": 0.9686,
+   "limit_of_the_next": 1.02
+  },
+  {
+   "p": 0.8,
+   "simple": 0.00667,
+   "proved": 0.105,
+   "cubed": 0.486,
+   "limit": 0.9926,
+   "limit_of_the_next": 1.0077
+  },
+  {
+   "p": 0.9,
+   "simple": 0.0267,
+   "proved": 0.278,
+   "cubed": 0.543,
+   "limit": 0.9946,
+   "limit_of_the_next": 1.0
+  }
+ ],
+ "errors": {
+  "laws": 60,
+  "largest_ratio": 0.975766,
+  "odd_horizons_that_need_two": 729
+ }
+}

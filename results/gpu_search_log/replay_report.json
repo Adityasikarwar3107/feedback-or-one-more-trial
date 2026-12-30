@@ -1,0 +1,23 @@
+{
+ "report": [
+  {
+   "shard": 0,
+   "rows": 126816,
+   "rows_expected": 126816,
+   "kept": 58065,
+   "kept_expected": 58065,
+   "crc_match": 58065
+  },
+  {
+   "shard": 1,
+   "rows": 127720,
+   "rows_expected": 127720,
+   "kept": 58465,
+   "kept_expected": 58465,
+   "crc_match": 58465
+  }
+ ],
+ "kept": 116530,
+ "crc_match": 116530,
+ "ok": true
+}

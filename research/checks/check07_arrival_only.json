@@ -1,0 +1,186 @@
+{
+ "ns": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "triples": 1172,
+ "counts": {
+  "3|arrivals alone capture the gain": 14,
+  "3|gain needs outcome feedback": 193,
+  "3|tie": 965,
+  "4|arrivals alone capture the gain": 229,
+  "4|arrivals capture part": 125,
+  "4|gain needs outcome feedback": 486,
+  "4|tie": 332,
+  "5|arrivals alone capture the gain": 17,
+  "5|arrivals capture part": 35,
+  "5|gain needs outcome feedback": 335,
+  "5|tie": 785,
+  "6|arrivals alone capture the gain": 107,
+  "6|arrivals capture part": 203,
+  "6|gain needs outcome feedback": 530,
+  "6|tie": 332,
+  "7|arrivals alone capture the gain": 17,
+  "7|arrivals capture part": 50,
+  "7|gain needs outcome feedback": 413,
+  "7|tie": 692,
+  "8|arrivals alone capture the gain": 69,
+  "8|arrivals capture part": 220,
+  "8|gain needs outcome feedback": 551,
+  "8|tie": 332,
+  "9|arrivals alone capture the gain": 16,
+  "9|arrivals capture part": 63,
+  "9|gain needs outcome feedback": 510,
+  "9|tie": 583,
+  "10|arrivals alone capture the gain": 48,
+  "10|arrivals capture part": 229,
+  "10|gain needs outcome feedback": 563,
+  "10|tie": 332,
+  "11|arrivals alone capture the gain": 16,
+  "11|arrivals capture part": 64,
+  "11|gain needs outcome feedback": 527,
+  "11|tie": 565,
+  "12|arrivals alone capture the gain": 36,
+  "12|arrivals capture part": 235,
+  "12|gain needs outcome feedback": 569,
+  "12|tie": 332,
+  "13|arrivals alone capture the gain": 16,
+  "13|arrivals capture part": 65,
+  "13|gain needs outcome feedback": 544,
+  "13|tie": 547
+ },
+ "share_of_gain_captured_by_arrivals": {
+  "3": {
+   "strict": 207,
+   "zero": 193,
+   "full": 14,
+   "mean": 0.06763285024154589
+  },
+  "4": {
+   "strict": 840,
+   "zero": 486,
+   "full": 229,
+   "mean": 0.3038182592438104
+  },
+  "5": {
+   "strict": 387,
+   "zero": 335,
+   "full": 17,
+   "mean": 0.08840506377604898
+  },
+  "6": {
+   "strict": 840,
+   "zero": 530,
+   "full": 107,
+   "mean": 0.25053559155459304
+  },
+  "7": {
+   "strict": 480,
+   "zero": 413,
+   "full": 17,
+   "mean": 0.08354400841931947
+  },
+  "8": {
+   "strict": 840,
+   "zero": 551,
+   "full": 69,
+   "mean": 0.22226188249200862
+  },
+  "9": {
+   "strict": 589,
+   "zero": 510,
+   "full": 16,
+   "mean": 0.07312154744007161
+  },
+  "10": {
+   "strict": 840,
+   "zero": 563,
+   "full": 48,
+   "mean": 0.20818271796022214
+  },
+  "11": {
+   "strict": 607,
+   "zero": 527,
+   "full": 16,
+   "mean": 0.07367045577697552
+  },
+  "12": {
+   "strict": 840,
+   "zero": 569,
+   "full": 36,
+   "mean": 0.20062250052672884
+  },
+  "13": {
+   "strict": 625,
+   "zero": 544,
+   "full": 16,
+   "mean": 0.07217408802094631
+  }
+ },
+ "examples_with_arrival_gain": [
+  {
+   "p": "13/23",
+   "q": "1/23",
+   "e": "3/47",
+   "n": 4,
+   "fixed": 0.3879939573589167,
+   "arrival_only": 0.38796148657336665,
+   "adaptive": 0.3814497341169756
+  },
+  {
+   "p": "13/23",
+   "q": "1/23",
+   "e": "3/47",
+   "n": 5,
+   "fixed": 0.37387788758014584,
+   "arrival_only": 0.37381576955561535,
+   "adaptive": 0.3640358600443719
+  },
+  {
+   "p": "13/23",
+   "q": "1/23",
+   "e": "3/47",
+   "n": 6,
+   "fixed": 0.36035121113851093,
+   "arrival_only": 0.36026207427358253,
+   "adaptive": 0.35090443277969185
+  },
+  {
+   "p": "13/23",
+   "q": "1/23",
+   "e": "3/47",
+   "n": 7,
+   "fixed": 0.3473861693123054,
+   "arrival_only": 0.34727245944628626,
+   "adaptive": 0.33660303917496986
+  },
+  {
+   "p": "13/23",
+   "q": "1/23",
+   "e": "3/47",
+   "n": 8,
+   "fixed": 0.3349564335291956,
+   "arrival_only": 0.33482042573851284,
+   "adaptive": 0.3246079673729729
+  },
+  {
+   "p": "13/23",
+   "q": "1/23",
+   "e": "3/47",
+   "n": 9,
+   "fixed": 0.32303702708181736,
+   "arrival_only": 0.3228808367335348,
+   "adaptive": 0.31228959436047676
+  }
+ ],
+ "seconds": 41.4
+}

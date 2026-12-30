@@ -1,0 +1,15 @@
+{
+ "seed": 1,
+ "seconds": 55.0,
+ "tested": 480,
+ "not_certified": 0,
+ "examples": [],
+ "counts": {
+  "certified s=1 k=1": 220,
+  "certified s=1 k=2": 3,
+  "certified s=2 k=1": 47,
+  "certified s=2 k=2": 203,
+  "certified s=3 k=1": 6,
+  "certified s=4 k=1": 1
+ }
+}

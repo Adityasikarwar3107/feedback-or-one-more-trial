@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votes, checks and when waiting pays</title>
+<style>
+:root{
+  --surface:#ffffff; --panel:#eef3f5; --ink:#102e43; --soft:#435f72; --line:#c3d1d8; --field:#ffffff;
+  --vote:#286199; --check:#b44f22; --react:#0b7461;
+  --r-votes:#d5e4f3; --r-checks:#f7dfd1; --r-simple:#f3f0c9; --r-react:#c9ebe4;
+}
+@media (prefers-color-scheme:dark){:root{
+  --surface:#0f2230; --panel:#17303f; --ink:#e8f0f4; --soft:#a9c0cc; --line:#365364; --field:#0f2230;
+  --vote:#7fb2e6; --check:#ee9567; --react:#62ccb6;
+  --r-votes:#24486b; --r-checks:#6a3a24; --r-simple:#55522a; --r-react:#1c5d52;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);font:1.0625rem/1.5 Seravek,"Gill Sans Nova",Ubuntu,Calibri,"DejaVu Sans",source-sans-pro,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:68rem;margin:0 auto;padding:2.25rem 1.25rem 3rem}
+h1{font-size:2.1rem;line-height:1.15;font-weight:600;margin:0 0 .5rem;letter-spacing:-.01em}
+h2{font-size:1.1rem;font-weight:600;margin:0 0 .6rem}
+p{margin:0 0 .8rem;max-width:44rem}
+.intro{color:var(--soft)}
+.cols{display:grid;grid-template-columns:minmax(17rem,21rem) minmax(0,1fr);gap:2.5rem;margin-top:1.8rem;align-items:start}
+form{background:var(--panel);padding:1.1rem 1.2rem 1.2rem;border-radius:.4rem}
+.grid{display:grid;grid-template-columns:1fr 5.4rem 5.4rem;gap:.5rem .6rem;align-items:center}
+.grid .head{font-weight:600;display:flex;gap:.4rem;align-items:center}
+input{font:inherit;color:inherit;width:100%;padding:.3rem .45rem;background:var(--field);border:1px solid var(--line);border-radius:.25rem;font-variant-numeric:tabular-nums}
+input[type=checkbox]{width:1.1rem;height:1.1rem;margin:0;accent-color:var(--vote)}
+input:invalid{border-color:var(--check);border-width:2px}
+:focus-visible{outline:3px solid var(--react);outline-offset:2px}
+.one{display:grid;grid-template-columns:1fr 5.4rem;gap:.5rem .6rem;align-items:center;margin-top:.9rem}
+.free{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.free .one{max-width:21rem;margin:0 0 .9rem}
+.menu{display:grid;grid-template-columns:minmax(17rem,21rem) minmax(0,1fr);gap:2.5rem;align-items:start}
+.menu .grid{margin-bottom:.9rem;grid-template-columns:1fr 4.4rem 4.4rem}
+.menu .one{grid-template-columns:1fr 4.4rem;max-width:none;margin:.9rem 0 0}
+.menu .answer{max-width:none}
+.menu .quiet{color:var(--ink);background:none;border:1px solid var(--soft);margin-left:.4rem}
+button:disabled{opacity:.45;cursor:default}
+.tick{display:flex;gap:.5rem;align-items:center;margin-top:.7rem}
+details{margin-top:1.1rem}
+summary{cursor:pointer;font-weight:600}
+details>*:not(summary){margin-top:.7rem}
+.note{font-size:.95rem;color:var(--soft)}
+button{font:inherit;color:var(--surface);background:var(--ink);border:0;border-radius:.25rem;padding:.4rem .9rem;margin-top:.8rem;cursor:pointer}
+.answer{font-size:1.55rem;line-height:1.25;font-weight:600;margin:0 0 .5rem;max-width:34rem}
+.strip{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 .5rem;padding:.8rem .9rem;border:2px solid var(--ink);border-radius:.4rem;width:fit-content;max-width:100%}
+.tok{width:1.7rem;height:1.7rem;flex:none}
+.v{background:var(--vote);border-radius:50%}
+.c{background:var(--check);border-radius:.15rem}
+.dot{width:.85rem;height:.85rem;display:inline-block;flex:none}
+.tablewrap{overflow-x:auto;margin:1.6rem 0 1.8rem}
+table{border-collapse:collapse;width:100%;font-size:1rem}
+caption{text-align:left;font-weight:600;font-size:1.1rem;padding-bottom:.5rem}
+th,td{text-align:left;padding:.42rem .9rem .42rem 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:400}
+thead th{color:var(--soft);font-size:.95rem}
+.num{text-align:right}
+tr.pick th,tr.pick td{font-weight:600}
+.map{display:grid;grid-template-columns:minmax(0,27rem) minmax(11rem,1fr);gap:1.5rem;align-items:start}
+.plot{position:relative}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--soft);font-size:13px}
+.legend{list-style:none;margin:0;padding:0;font-size:1rem}
+.legend li{display:flex;gap:.55rem;padding:.25rem 0;align-items:baseline;color:var(--soft)}
+.legend li.on{color:var(--ink);font-weight:600}
+.legend i{width:1rem;height:1rem;flex:none;border:1px solid var(--line);transform:translateY(.15rem)}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surface);padding:.3rem .55rem;border-radius:.25rem;font-size:.92rem;line-height:1.35;max-width:14rem;display:none}
+.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;max-width:32rem}
+.next label{display:flex;flex-direction:column;justify-content:space-between;gap:.25rem}
+footer{margin-top:2.4rem;color:var(--soft);font-size:.98rem}
+@media (max-width:52rem){.cols,.map,.menu{grid-template-columns:minmax(0,1fr);gap:1.5rem}main{padding-top:1.4rem}h1{font-size:1.7rem}}
+@media print{form button,details{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Send everything at once, or wait for results?</h1>
+<p class="intro">You compare two options with two kinds of measurement, a quick vote and a slower check. Enter how often each of them reports and how often its reports are right. The page finds the schedule with the smallest worst-case error. Nothing leaves your computer.</p>
+
+<div class="cols">
+<form id="f" autocomplete="off" onsubmit="return false">
+  <h2>Your measurements</h2>
+  <div class="grid">
+    <span></span><span class="head"><span class="dot v"></span>Vote</span><span class="head"><span class="dot c"></span>Check</span>
+    <span id="l1">How often it reports</span><input id="s" type="number" min="0.01" max="1" step="any" value="0.8" required aria-labelledby="l1 lv"><input id="q" type="number" min="0.01" max="1" step="any" value="0.2" required aria-labelledby="l1 lc">
+    <span id="l2">How often a report is right</span><input id="p" type="number" min="0.501" max="1" step="any" value="0.7" required aria-labelledby="l2 lv"><input id="g" type="number" min="0.501" max="1" step="any" value="0.95" required aria-labelledby="l2 lc">
+  </div>
+  <span id="lv" hidden>, vote</span><span id="lc" hidden>, check</span>
+  <div class="one">
+    <label for="n">Slots</label><input id="n" type="number" min="1" max="20" step="1" value="8" required>
+    <label for="m">Votes that one slot buys</label><input id="m" type="number" min="1" max="50" step="1" value="1" required>
+  </div>
+  <p class="note" style="margin-top:.8rem">A slot buys one check or one group of votes, which then reports its majority. A tie counts as no report.</p>
+  <details>
+    <summary>Start from pilot counts</summary>
+    <p class="note">Count on cases where you know which option is better. Reliability differs from pair to pair, so use several pairs of options that resemble yours.</p>
+    <div class="grid">
+      <span></span><span class="head">Vote</span><span class="head">Check</span>
+      <span id="c1">Right</span><input id="vr" type="number" min="0" step="1" value="60" aria-labelledby="c1 lv"><input id="cr" type="number" min="0" step="1" value="19" aria-labelledby="c1 lc">
+      <span id="c2">Wrong</span><input id="vw" type="number" min="0" step="1" value="20" aria-labelledby="c2 lv"><input id="cw" type="number" min="0" step="1" value="1" aria-labelledby="c2 lc">
+      <span id="c3">No report</span><input id="vt" type="number" min="0" step="1" value="20" aria-labelledby="c3 lv"><input id="ct" type="number" min="0" step="1" value="80" aria-labelledby="c3 lc">
+    </div>
+    <label class="tick"><input id="careful" type="checkbox" checked> Use cautious 95% bounds for reliability</label>
+    <button type="button" id="use">Use these counts</button>
+    <p class="note" id="pilotmsg" role="status"></p>
+  </details>
+</form>
+
+<section aria-live="polite">
+  <p class="answer" id="answer"></p>
+  <p id="why"></p>
+  <div id="plan">
+    <div class="strip" id="strip" role="img"></div>
+    <p id="striptext"></p>
+    <p id="rule"></p>
+    <p id="stop"></p>
+  </div>
+</section>
+</div>
+
+<section class="free" aria-live="polite">
+  <h2>If you can stop at any time</h2>
+  <div class="one"><label for="z">Largest error you accept, %</label><input id="z" type="number" min="0.1" max="45" step="any" value="5" required></div>
+  <p class="answer" id="freeanswer"></p>
+  <p id="freetext"></p>
+  <p id="freewhy" class="note"></p>
+</section>
+
+<div class="tablewrap"><table>
+  <caption>What each design achieves</caption>
+  <thead><tr><th scope="col">Design</th><th scope="col">Measurements</th><th scope="col" class="num">Rounds</th><th scope="col" class="num">Error, %</th><th scope="col" class="num">Slots used with early stopping</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table></div>
+
+<h2>Where your measurements lie</h2>
+<p id="maptext" class="note"></p>
+<div class="map">
+  <div class="plot"><svg id="map" viewBox="0 0 440 330" role="img" aria-label="Map of the best design for every reliability of the vote and every availability of the check"></svg><div id="tip"></div></div>
+  <ul class="legend" id="legend"></ul>
+</div>
+
+<details id="nextbox">
+  <summary>React to every result instead</summary>
+  <p>Enter what you have seen so far. A lead counts reports for the first option minus reports for the second.</p>
+  <div class="next">
+    <label for="left">Slots left<input id="left" type="number" min="1" max="20" step="1" value="8"></label>
+    <label for="nv">Lead in votes<input id="nv" type="number" min="-20" max="20" step="1" value="0"></label>
+    <label for="nc">Lead in checks<input id="nc" type="number" min="-20" max="20" step="1" value="0"></label>
+  </div>
+  <p id="nexttext" role="status"></p>
+</details>
+
+<section class="free">
+  <h2>If you have more than two kinds of measurement</h2>
+  <div class="menu">
+    <form id="mf" autocomplete="off" onsubmit="return false">
+      <div class="grid" id="mg"></div>
+      <div class="one"><label for="mn">Slots</label><input id="mn" type="number" min="2" max="8" step="1" value="6" required></div>
+      <button type="button" id="madd">Add one</button><button type="button" id="mdel" class="quiet">Remove the last</button>
+    </form>
+    <div aria-live="polite"><p class="answer" id="manswer"></p><p id="mwhy"></p><p id="mnum"></p><p id="mnot"></p></div>
+  </div>
+</section>
+
+<footer>
+  <p>The error is the largest probability of choosing the worse option, whichever option is better, as long as votes and checks are at least as reliable as stated and their reports are independent. The rules are Theorem 2, Corollaries 1 and 2 and Supplementary Propositions 2.15, 2.17 and 2.19 (19.15, 19.17 and 19.19 in the technical report, which also has the rule for settled schedules as 19.18) of the article "When feedback is worth more than one extra trial". The programs feedback_rule.py and feedback_menu.py in the same folder do the same calculations.</p>
+</footer>
+</main>
+
+<script id="engine">
+"use strict";
+/* Pure functions.  p: probability that a vote is right when it reports, s: that it reports, e: that a check is wrong when it reports, q: that it reports. */
+const Engine = (() => {
+  const TINY = 1e-9, TOL = 1e-12;
+  const clip = x => Math.min(1 - TINY, Math.max(TINY, x));
+
+  /* critical availability q_c(p,e) of Theorem 2, for e < 1-p */
+  function critical(p, e) {
+    const r = 1 - p, lam = p / r, mu = (1 - e) / e, al = 1 - e - e * lam, de = Math.max(p * lam / mu - r, 0), k = lam * lam / mu;
+    const root = (a, b, c) => 2 * c / (b + Math.sqrt(b * b + 4 * a * c));
+    const q = [root(e * (1 - e) * (lam - 1) - al, al + p * (1 - 2 * e) - (1 - e) * de, p * (p - r)), de / (e * (lam - 1))];
+    if (k > 1) q.push(root(e * (al - lam + 1), e * (lam - 1) + de + r * (1 - e - e * k), de + r * (p - r * k)));
+    return Math.max(...q);
+  }
+
+  /* kind: "votes" or "checks" (use only these), "fixed" (one vote, otherwise checks), "wait" (votes until one reports, then checks), "react".
+     swapped: the check errs more often than the vote, so that the two exchange roles in "fixed", "wait" and "react" */
+  function verdict(p, q, e, s) {
+    const r = 1 - p;
+    if (e >= r - TOL && q <= s + TOL) return {kind: "votes", swapped: false};
+    if (e <= r + TOL && q * (1 - 2 * e) >= s * (p - r) - TOL) return {kind: "checks", swapped: false};
+    if (e > r) { const v = verdict(1 - e, s, r, q); return v.kind === "checks" ? {kind: "votes", swapped: false} : {kind: v.kind, swapped: true, critical: v.critical}; }
+    const qc = s * critical(p, e), ok = q >= qc - TOL;
+    return {kind: ok ? (s >= 1 - TOL ? "fixed" : "wait") : "react", swapped: false, critical: qc};
+  }
+
+  /* distribution of the net number of reports for the better option after n uses, index n + net; an instrument reports with probability a and is then right with probability b.
+     Only positive terms are added here and below, so that very small errors keep their relative accuracy */
+  function net(a, b, n) {
+    let d = [1]; const up = a * b, down = a * (1 - b), none = 1 - a;
+    for (let t = 0; t < n; t++) { const f = new Array(d.length + 2).fill(0); d.forEach((x, i) => { f[i] += down * x; f[i + 1] += none * x; f[i + 2] += up * x; }); d = f; }
+    return d;
+  }
+  function scheduleError(p, q, e, s, votes, checks) {
+    const V = net(s, p, votes), C = net(q, 1 - e, checks); let x = 0;
+    V.forEach((a, i) => C.forEach((b, j) => { x += Math.min(a * b, V[2 * votes - i] * C[2 * checks - j]); }));
+    return x / 2;
+  }
+  /* best schedule of n slots that is fixed in advance; among equals the one with fewer votes */
+  function bestFixed(p, q, e, s, n) {
+    const f = Array.from({length: n + 1}, (_, a) => scheduleError(p, q, e, s, a, n - a)), low = Math.min(...f), votes = f.findIndex(x => x <= low * (1 + 1e-11));
+    return {votes, checks: n - votes, error: f[votes], votesOnly: f[n], checksOnly: f[0]};
+  }
+
+  /* best design that reacts to every result, and best design in which only the last two slots react */
+  function adaptive(p, q, e, s, n) {
+    const u = Math.log(p / (1 - p)), v = Math.log((1 - e) / e), w = 2 * n + 1, at = (i, j) => (i + n) * w + j + n;
+    const post = (i, j) => 1 / (1 + Math.exp(-(i * u + j * v)));
+    const after = (V, i, j) => { const a = post(i, j), b = post(-i, -j), o = V[at(i, j)];
+      return [(1 - s) * o + s * ((a * p + b * (1 - p)) * V[at(i + 1, j)] + (a * (1 - p) + b * p) * V[at(i - 1, j)]), (1 - q) * o + q * ((a * (1 - e) + b * e) * V[at(i, j + 1)] + (a * e + b * (1 - e)) * V[at(i, j - 1)])]; };
+    const each = (m, f) => { for (let i = -m; i <= m; i++) for (let j = -m + Math.abs(i); j <= m - Math.abs(i); j++) f(i, j); };
+    const end = new Float64Array(w * w); each(n, (i, j) => { end[at(i, j)] = Math.min(post(i, j), post(-i, -j)); });
+    const next = []; let V = end, two = end;
+    for (let t = 1; t <= n; t++) {
+      const W = new Float64Array(w * w), rule = {};
+      each(n - t, (i, j) => { const [a, b] = after(V, i, j); W[at(i, j)] = Math.min(a, b); rule[i + " " + j] = Math.abs(a - b) <= 1e-11 * a ? "either" : a < b ? "vote" : "check"; });
+      next[t] = rule; V = W; if (t === Math.min(2, n)) two = W;
+    }
+    let late = null;
+    for (let a = 0; a <= Math.max(n - 2, 0); a++) {
+      let U = two;
+      for (let t = 3; t <= n; t++) { const W = new Float64Array(w * w); each(n - t, (i, j) => { W[at(i, j)] = after(U, i, j)[t - 2 <= a ? 0 : 1]; }); U = W; }
+      const x = U[at(0, 0)]; if (!late || x < late.error * (1 - 1e-11)) late = {votes: a, checks: Math.max(n - 2, 0) - a, error: x};
+    }
+    return {error: V[at(0, 0)], next, lastTwo: late, post};
+  }
+
+  /* smallest number of additional slots with which a schedule fixed in advance is at least as good */
+  function additional(p, q, e, s, n, target) {
+    for (let m = 0; m <= n; m++) { const f = bestFixed(p, q, e, s, n + m); if (f.error <= target * (1 + 1e-11)) return Object.assign({more: m}, f); }
+  }
+
+  /* one after the other, stopped as soon as the remaining slots cannot change the decision: better order and mean number of slots, for errors at their largest values */
+  function settled(p, q, e, s, votes, checks) {
+    const u = Math.log(p / (1 - p)), v = Math.log((1 - e) / e); let best = null;
+    for (const first of ["checks", "votes"]) {
+      const order = first === "checks" ? "C".repeat(checks) + "V".repeat(votes) : "V".repeat(votes) + "C".repeat(checks); let W = new Map([["0 0", 1]]), mean = 0;
+      for (let t = 0; t < order.length; t++) {
+        const rest = order.slice(t), b = rest.split("C").length - 1, a = rest.length - b, N = new Map(), add = (k, x) => N.set(k, (N.get(k) || 0) + x);
+        for (const [k, x] of W) {
+          const [i, j] = k.split(" ").map(Number); if (Math.abs(i * u + j * v) > a * u + b * v + 1e-9) continue;
+          mean += x;
+          if (order[t] === "V") { add((i + 1) + " " + j, x * s * p); add((i - 1) + " " + j, x * s * (1 - p)); add(k, x * (1 - s)); }
+          else { add(i + " " + (j + 1), x * q * (1 - e)); add(i + " " + (j - 1), x * q * e); add(k, x * (1 - q)); }
+        }
+        W = N;
+      }
+      if (!best || mean < best.mean - 1e-12) best = {first, mean};
+    }
+    return best;
+  }
+
+  /* a comparison that may stop at any time: one instrument, stopped as soon as one option leads by `lead` reports, the smallest lead with an error of at most `error`.
+     mean: slots on average at the stated reliability, most: the largest average if the instrument is more reliable, least: no design with this error uses fewer slots on average */
+  function untilLead(p, q, e, s, error) {
+    const f = (name, a, x) => { const h = Math.log((1 - x) / x), edge = a * (1 - 2 * x), lead = Math.max(1, Math.ceil(Math.log((1 - error) / error) / h - 1e-9)), z = 1 / (1 + Math.exp(lead * h));
+      return {name, lead, error: z, mean: lead * (1 - 2 * z) / edge, most: lead / edge, least: (1 - 2 * error) * Math.log((1 - error) / error) / (edge * h)}; };
+    const votes = f("votes", s, 1 - p), checks = f("checks", q, e); return {votes, checks, use: votes.mean <= checks.mean ? votes : checks, least: Math.min(votes.least, checks.least)};
+  }
+  /* smallest number of slots with which some schedule sent at once has an error of at most `error`, or null if `most` slots are not enough */
+  function atOnce(p, q, e, s, error, most = 400) {
+    const u = Math.log(p / (1 - p)), v = Math.log((1 - e) / e), N = [[1]], M = [[1]], step = (d, a, b) => { const f = new Array(d.length + 2).fill(0); d.forEach((x, i) => { f[i] += a * (1 - b) * x; f[i + 1] += (1 - a) * x; f[i + 2] += a * b * x; }); return f; };
+    const wrong = (V, C) => { const a = (V.length - 1) / 2, b = (C.length - 1) / 2, low = [0]; let x = 0, out = 0; C.forEach(y => low.push(x += y));
+      for (let i = -a; i <= a; i++) { const t = -i * u / v, j = Math.ceil(t - 1e-9), half = Math.abs(t - j) <= 1e-9 && Math.abs(j) <= b ? C[j + b] / 2 : 0; out += V[i + a] * (low[Math.min(Math.max(j + b, 0), 2 * b + 1)] + half); } return out; };
+    const enough = n => { while (N.length <= n) { N.push(step(N[N.length - 1], s, p)); M.push(step(M[M.length - 1], q, 1 - e)); } for (let b = 0; b <= n; b++) if (wrong(N[n - b], M[b]) <= error * (1 + 1e-12)) return true; return false; };
+    let hi = 8; while (!enough(hi)) { if (hi === most) return null; hi = Math.min(2 * hi, most); }
+    let lo = 0; while (hi - lo > 1) { const c = (lo + hi) >> 1; if (enough(c)) hi = c; else lo = c; } return hi;
+  }
+
+  /* the majority of m votes: probability that it reports, and that it is then right */
+  function majority(p, s, m) {
+    const d = net(s, p, m); let up = 0, down = 0; d.forEach((x, i) => { if (i > m) up += x; else if (i < m) down += x; });
+    return {s: up + down, p: up / (up + down)};
+  }
+  /* Clopper-Pearson lower bound for the probability of success, rounded down to four decimals */
+  function lower(k, n, alpha) {
+    if (!k) return 0;
+    const lf = [0]; for (let i = 1; i <= n; i++) lf[i] = lf[i - 1] + Math.log(i);
+    const tail = x => { let t = 0; for (let i = k; i <= n; i++) t += Math.exp(lf[n] - lf[i] - lf[n - i] + i * Math.log(x) + (n - i) * Math.log1p(-x)); return t; };
+    let lo = 0, hi = 10000; while (hi - lo > 1) { const c = (lo + hi) >> 1; if (tail(c / 10000) <= alpha) lo = c; else hi = c; }
+    return lo / 10000;
+  }
+
+  /* Any number of measurements, each [q, e]: it reports with probability q, and a report is wrong with probability e.  Corollary 2 and Supplementary Proposition 2.15.
+     leader: the one with the largest edge q(1-2e); best: the one with the fewest errors; useful: those that the rules do not exclude; helps: "never", "any" (every number of slots from two), "even2" or "even4" (every even number from two or four) */
+  function menu(list) {
+    const edge = i => list[i][0] * (1 - 2 * list[i][1]), err = i => list[i][1], all = list.map((_, i) => i), same = (i, j) => Math.abs(edge(i) - edge(j)) <= TOL && Math.abs(err(i) - err(j)) <= TOL;
+    const leader = all.reduce((i, j) => edge(j) > edge(i) + TOL || (Math.abs(edge(i) - edge(j)) <= TOL && err(j) < err(i) - TOL) ? j : i);
+    const kept = all.filter(i => !all.some(j => j !== i && edge(j) >= edge(i) - TOL && err(j) <= err(i) + TOL && (!same(i, j) || j < i)));
+    if (kept.length === 1) return {leader, best: leader, useful: kept, helps: "never"};
+    const rest = kept.filter(i => i !== leader), best = rest.reduce((i, j) => err(j) < err(i) ? j : i), r = err(leader); if (list[leader][0] < 1 - TOL) return {leader, best, useful: kept, helps: "any"};
+    const index = i => list[i][0] * (r - err(i)) / (1 - list[i][0]), more = rest.filter(i => index(i) > index(best) * (1 + 1e-12)); if (more.length) return {leader, best, useful: all.filter(i => i === leader || i === best || more.includes(i)), helps: "even2"};
+    return {leader, best, useful: all.filter(i => i === leader || i === best), helps: verdict(1 - r, list[best][0], err(best), 1).kind === "react" ? "even4" : "never"};
+  }
+  /* best schedule of n slots that is sent at once */
+  function menuFixed(list, n) {
+    const nets = list.map(([q, e]) => Array.from({length: n + 1}, (_, c) => net(q, 1 - e, c))), counts = []; let best = null;
+    const go = (i, left, A, B) => { const last = i === list.length - 1;
+      for (let c = last ? left : 0; c <= left; c++) { const d = nets[i][c], z = d.length - 1; counts[i] = c;
+        if (last) { let x = 0; for (let a = 0; a < A.length; a++) for (let j = 0; j <= z; j++) x += Math.min(A[a] * d[j], B[a] * d[z - j]); if (!best || x / 2 < best.error * (1 - 1e-11)) best = {error: x / 2, counts: counts.slice()}; }
+        else { const U = [], V = []; for (let a = 0; a < A.length; a++) for (let j = 0; j <= z; j++) { U.push(A[a] * d[j]); V.push(B[a] * d[z - j]); } go(i + 1, left - c, U, V); } } };
+    go(0, n, [1], [1]); return best;
+  }
+  /* error of the best design of n slots that reacts to every result */
+  function menuAdaptive(list, n) {
+    const k = list.length, w = 2 * n + 1, step = list.map((_, i) => w ** i), h = list.map(([, e]) => Math.log((1 - e) / e)), origin = n * step.reduce((a, b) => a + b, 0);
+    const visit = (m, f) => { const go = (i, left, at, x) => { if (i === k) { f(at, x); return; } for (let c = -left; c <= left; c++) go(i + 1, left - Math.abs(c), at + c * step[i], x + c * h[i]); }; go(0, m, origin, 0); };
+    let V = new Float64Array(w ** k), W = new Float64Array(w ** k); visit(n, (at, x) => { V[at] = 1 / (1 + Math.exp(Math.abs(x))); });
+    for (let t = 1; t <= n; t++) { visit(n - t, (at, x) => { const a = 1 / (1 + Math.exp(-x)), b = 1 / (1 + Math.exp(x)); let low = Infinity;
+      for (let i = 0; i < k; i++) { const [q, e] = list[i], y = (1 - q) * V[at] + q * ((a * (1 - e) + b * e) * V[at + step[i]] + (a * e + b * (1 - e)) * V[at - step[i]]); if (y < low) low = y; } W[at] = low; }); [V, W] = [W, V]; }
+    return V[origin];
+  }
+  /* the smallest schedule sent at once that is at least as good as reacting to every one of n results */
+  function menuReplace(list, n, target) { for (let m = 0; m <= n; m++) { const f = menuFixed(list, n + m); if (f.error <= target * (1 + 1e-11)) return Object.assign({more: m}, f); } }
+  return {clip, critical, verdict, net, scheduleError, bestFixed, adaptive, additional, settled, untilLead, atOnce, majority, lower, menu, menuFixed, menuAdaptive, menuReplace};
+})();
+</script>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id), pc = x => (100 * x).toFixed(2), many = (k, one) => k + " " + one + (k === 1 ? "" : "s");
+const TEXT = {votes: "Votes only", checks: "Checks only", fixed: "One vote, otherwise checks", wait: "Votes until one reports, then checks", react: "Choose after every result"};
+const SWAP = {fixed: "One check, otherwise votes", wait: "Checks until one reports, then votes", react: TEXT.react};
+const FILL = {votes: "--r-votes", checks: "--r-checks", fixed: "--r-simple", wait: "--r-simple", react: "--r-react"};
+const name = v => v.swapped ? SWAP[v.kind] : TEXT[v.kind];
+let now = null;
+
+function read() {
+  const x = {}; for (const k of ["s", "q", "p", "g", "n", "m"]) { const f = $(k); if (!f.checkValidity() || f.value === "") return null; x[k] = Number(f.value); }
+  let p = Engine.clip(x.p), s = x.s; if (x.m > 1) ({p, s} = Engine.majority(p, s, x.m));
+  return {p: Engine.clip(p), s, q: x.q, e: Engine.clip(1 - x.g), n: x.n, m: x.m};
+}
+
+function strip(votes, checks) {
+  const box = $("strip"); box.replaceChildren(); const one = c => { const t = document.createElement("span"); t.className = "tok " + c; box.append(t); };
+  for (let i = 0; i < votes; i++) one("v"); for (let i = 0; i < checks; i++) one("c"); box.setAttribute("aria-label", mix(votes, checks) + " at once");
+}
+const mix = (v, c) => [v && many(v, now && now.m > 1 ? "group" : "vote") + (now && now.m > 1 ? " of " + now.m + " votes" : ""), c && many(c, "check")].filter(Boolean).join(" and ");
+
+function free() {
+  const f = $("z"), ok = now && f.checkValidity() && f.value !== "", out = ["freeanswer", "freetext", "freewhy"].map($); if (!ok) { out.forEach(o => { o.textContent = ""; }); if (now) out[1].textContent = "Enter an error between 0.1 and 45%."; return; }
+  const {p, q, e, s} = now, z = Number(f.value) / 100, r = Engine.untilLead(p, q, e, s, z), a = r.use, b = a.name === "votes" ? r.checks : r.votes, n = Engine.atOnce(p, q, e, s, z), word = x => x.name === "votes" && now.m > 1 ? "groups of votes" : x.name;
+  out[0].textContent = "Use only " + word(a) + ", and stop when one option leads by " + many(a.lead, "report") + ".";
+  out[1].textContent = "The error is at most " + pc(a.error) + "%. This takes " + a.mean.toFixed(1) + " slots on average, or up to " + a.most.toFixed(1) + " if " + word(a) + " are more reliable than stated. A single comparison can take longer. Sent at once, " + (n ? many(n, "slot") + (n === 1 ? " is" : " are") : "more than 400 slots are") + " needed for an error of at most " + f.value + "%.";
+  out[2].textContent = "With " + word(b) + " alone the lead is " + b.lead + " and the average " + b.mean.toFixed(1) + " slots. No design with an error of at most " + f.value + "%, however it reacts to results, needs fewer than " + r.least.toFixed(1) + " on average.";
+}
+
+function show() {
+  now = read(); free(); const ok = !!now; for (const id of ["plan", "rows", "map", "legend", "nextbox"]) $(id).style.display = ok ? "" : "none";
+  if (!ok) { $("answer").textContent = "One of the entries is out of range."; $("why").textContent = "Shares lie between 0.01 and 1, reports must be right more than half of the time, and up to 20 slots are possible."; $("maptext").textContent = ""; return; }
+  const {p, q, e, s, n} = now, v = Engine.verdict(p, q, e, s), fix = Engine.bestFixed(p, q, e, s, n), ad = Engine.adaptive(p, q, e, s, n), gain = fix.error - ad.error, helps = gain > 1e-11 * fix.error;
+  let plan = fix, A, W;
+  if (v.kind === "votes") { plan = {votes: n, checks: 0, error: fix.votesOnly}; A = "Use only votes, and send them all at once."; W = "Votes are at least as reliable as checks and point to the better option by a wider margin. No design does better, and waiting for results cannot help."; }
+  else if (v.kind === "checks") { plan = {votes: 0, checks: n, error: fix.checksOnly}; A = "Use only checks, and send them all at once."; W = "Checks are at least as reliable as votes and point to the better option by a wider margin. No design does better, and waiting for results cannot help."; }
+  else if (v.kind === "fixed") { const a = v.swapped ? n - 1 : 1; plan = {votes: a, checks: n - a, error: Engine.scheduleError(p, q, e, s, a, n - a)}; A = v.swapped ? "Send one check and otherwise votes, all at once." : "Send one vote and otherwise checks, all at once."; W = "No design does better at any number of slots, so that waiting for results cannot help."; }
+  else if (!helps) { A = "With " + many(n, "slot") + ", send everything at once."; W = "Waiting for results can help with these measurements, but not with this number of slots."; }
+  else {
+    plan = Engine.additional(p, q, e, s, n, ad.error); const word = ["", "One more slot", "Two more slots", "Three more slots", "Four more slots"][plan.more] || plan.more + " more slots";
+    A = word + (plan.more === 1 ? " replaces" : " replace") + " waiting for results.";
+    W = "With " + many(n, "slot") + ", a design that reacts to every result lowers the error from " + pc(fix.error) + "% to " + pc(ad.error) + "%. A schedule of " + (n + plan.more) + " slots sent at once reaches " + pc(plan.error) + "%." + (v.kind === "wait" ? " If you do wait, send " + (v.swapped ? "checks until one reports and then only votes" : "votes until one reports and then only checks") + ". No design that reacts to results does better." : "");
+  }
+  $("answer").textContent = A; $("why").textContent = W; strip(plan.votes, plan.checks); const total = plan.votes + plan.checks, one = Engine.settled(p, q, e, s, plan.votes, plan.checks);
+  $("striptext").textContent = "Send " + mix(plan.votes, plan.checks) + " in one round. The error is at most " + pc(plan.error) + "%.";
+  const h = Math.log((1 - e) / e) / Math.log(p / (1 - p)), unit = now.m > 1 ? "group of votes" : "vote";
+  $("rule").textContent = plan.votes && plan.checks ? (h > 50 ? "Then follow the checks, and the votes only if the checks are level." : "Then add up the reports for each option. A " + unit + " counts 1 and a check " + (Math.abs(h - Math.round(h)) < 5e-3 ? Math.round(h) : h.toFixed(2)) + ". Choose the option with the higher total, or toss a coin if they are level.") : "Then choose the option with more reports, or toss a coin if they are level.";
+  $("stop").textContent = total > 1 ? "If you send them one at a time" + (plan.votes && plan.checks ? ", start with the " + one.first : "") + " and stop once the remaining ones cannot change the decision. The decision stays the same, and " + one.mean.toFixed(1) + " of " + total + " slots are used on average." : "";
+  if (total > 1 && !(plan.votes && plan.checks)) $("stop").textContent = $("stop").textContent.replace("at a time and stop", "at a time, stop");
+
+  const rows = [], add = (d, w, r, x, m, pick) => rows.push([d, w, r, x, m, pick]), mean = f => Engine.settled(p, q, e, s, f.votes, f.checks).mean.toFixed(1);
+  add("Votes only", mix(n, 0), 1, fix.votesOnly, mean({votes: n, checks: 0}), v.kind === "votes"); add("Checks only", mix(0, n), 1, fix.checksOnly, mean({votes: 0, checks: n}), v.kind === "checks");
+  if (v.kind !== "votes" && v.kind !== "checks") { const f = v.kind === "fixed" ? plan : fix; add("Best schedule sent at once", mix(f.votes, f.checks), 1, f.error, mean(f), !helps); }
+  if (helps) { if (n > 2) add("Only the last two slots react", mix(ad.lastTwo.votes, ad.lastTwo.checks) + ", then two more", 3, ad.lastTwo.error, "", false); add("Every slot reacts", "chosen one by one", n, ad.error, "", false); add("Sent at once with " + many(plan.more, "more slot"), mix(plan.votes, plan.checks), 1, plan.error, one.mean.toFixed(1), true); }
+  $("rows").replaceChildren(...rows.map(([d, w, r, x, m, pick]) => { const tr = document.createElement("tr"); if (pick) tr.className = "pick"; [[d, "th"], [w, "td"], [r, "td num"], [pc(x), "td num"], [m, "td num"]].forEach(([t, k]) => { const c = document.createElement(k.slice(0, 2)); if (k === "th") c.scope = "row"; else if (k.endsWith("num")) c.className = "num"; c.textContent = t; tr.append(c); }); return tr; }));
+  map(v); $("nextbox").style.display = helps ? "" : "none"; $("left").max = n; if (Number($("left").value) > n) $("left").value = n; now.ad = ad; next();
+}
+
+const X = x => 48 + (x - .5) * 2 * 372, Y = y => 282 - y * 262, NS = "http://www.w3.org/2000/svg";
+function map(v) {
+  const {p, q, e, s} = now, svg = $("map"), g = 1 - e, L = x => Math.min(1, s * (2 * x - 1) / (1 - 2 * e)), el = (t, a, txt) => { const z = document.createElementNS(NS, t); for (const k in a) z.setAttribute(k, a[k]); if (txt) z.textContent = txt; svg.append(z); return z; };
+  svg.replaceChildren(); const pts = (a, b, f, k = 160) => Array.from({length: k + 1}, (_, i) => { const x = a + (b - a) * i / k; return [X(x), Y(Math.max(0, Math.min(1, f(x))))]; }), poly = (P, c) => el("polygon", {points: P.map(z => z.map(t => t.toFixed(2)).join()).join(" "), fill: `var(${c})`});
+  const a = .5 + 1e-6, b = 1 - 1e-6, gl = Math.max(a, g - 1e-7), gr = Math.min(b, g + 1e-7), low = x => s * Engine.critical(x, e), high = x => s / Engine.critical(g, 1 - x);
+  poly([...pts(a, gl, L), [X(g), Y(1)], [X(.5), Y(1)]], "--r-checks"); poly([...pts(gr, b, L), [X(1), Y(0)], [X(g), Y(0)]], "--r-votes");
+  poly([...pts(a, gl, L), [X(g), Y(0)], [X(.5), Y(0)]], "--r-react"); poly([...pts(a, gl, L), ...pts(a, gl, x => Math.min(low(x), L(x))).reverse()], "--r-simple");
+  if (s < 1) { poly([...pts(gr, b, L), [X(1), Y(1)], [X(g), Y(1)]], "--r-react"); poly([...pts(gr, b, L), ...pts(gr, b, x => Math.max(L(x), high(x))).reverse()], "--r-simple"); }
+  for (const t of [0, .25, .5, .75, 1]) { el("line", {x1: 44, x2: 48, y1: Y(t), y2: Y(t), stroke: "var(--soft)"}); el("text", {x: 40, y: Y(t) + 4.5, "text-anchor": "end"}, t.toFixed(2).replace(/0$/, "").replace(/\.0$/, "")); }
+  for (const t of [.5, .6, .7, .8, .9, 1]) { el("line", {x1: X(t), x2: X(t), y1: 282, y2: 286, stroke: "var(--soft)"}); el("text", {x: X(t), y: 301, "text-anchor": "middle"}, t.toFixed(1)); }
+  el("path", {d: "M48 20V282H420", fill: "none", stroke: "var(--soft)"}); el("text", {x: 234, y: 322, "text-anchor": "middle"}, now.m > 1 ? "A group of votes is right when it reports" : "A vote is right when it reports"); el("text", {x: 48, y: 12}, "A check reports");
+  el("circle", {cx: X(p), cy: Y(q), r: 8, fill: "var(--ink)", stroke: "var(--surface)", "stroke-width": 2.5});
+  $("maptext").textContent = "The dot marks your entries. The regions hold for " + (now.m > 1 ? "groups of votes that report" : "votes that report") + " in " + pc(s).replace(/\.?0+$/, "") + "% of cases and for checks that are right in " + pc(g).replace(/\.?0+$/, "") + "% of their reports.";
+  const simple = s >= 1 ? "One vote, otherwise checks, all at once" : "One kind until it reports, then only the other", items = [["votes", "Votes only, all at once"], ["checks", "Checks only, all at once"], ["simple", simple], ["react", "The next choice depends on the results"]], here = v.kind === "fixed" || v.kind === "wait" ? "simple" : v.kind;
+  $("legend").replaceChildren(...items.map(([k, t]) => { const li = document.createElement("li"), i = document.createElement("i"); i.style.background = `var(--r-${k})`; if (k === here) li.className = "on"; li.append(i, document.createTextNode(t + (k === here ? " (your entries)" : ""))); return li; }));
+}
+$("map").addEventListener("pointermove", ev => {
+  if (!now) return; const b = $("map").getBoundingClientRect(), x = .5 + ((ev.clientX - b.left) * 440 / b.width - 48) / 744, y = (282 - (ev.clientY - b.top) * 330 / b.height) / 262, t = $("tip");
+  if (x <= .5 || x >= 1 || y <= 0 || y > 1) { t.style.display = "none"; return; }
+  t.style.display = "block"; t.textContent = "Vote right " + x.toFixed(2) + ", check reports " + y.toFixed(2) + ": " + name(Engine.verdict(x, y, now.e, now.s)).toLowerCase(); const left = (ev.clientX - b.left) + 14; t.style.left = Math.min(left, b.width - 150) + "px"; t.style.top = (ev.clientY - b.top + 16) + "px";
+});
+$("map").addEventListener("pointerleave", () => { $("tip").style.display = "none"; });
+
+function next() {
+  if (!now || !now.ad) return; const t = Number($("left").value), i = Number($("nv").value), j = Number($("nc").value), o = $("nexttext");
+  if (![t, i, j].every(Number.isInteger) || t < 1 || t > now.n) { o.textContent = "Enter between 1 and " + now.n + " slots left and whole numbers for the leads."; return; }
+  if (Math.abs(i) + Math.abs(j) > now.n - t) { o.textContent = "After " + many(now.n - t, "slot") + " the leads cannot add up to more than " + (now.n - t) + "."; return; }
+  const k = now.ad.next[t][i + " " + j], a = now.ad.post(i, j); o.textContent = "Next: " + (k === "either" ? "a vote or a check, which are equally good here" : k === "vote" ? (now.m > 1 ? "a group of votes" : "a vote") : "a check") + ". At the stated reliabilities the first option is the better one with probability " + a.toFixed(3) + ".";
+}
+$("use").addEventListener("click", () => {
+  const c = {}; for (const k of ["vr", "vw", "vt", "cr", "cw", "ct"]) c[k] = Math.max(0, Math.floor(Number($(k).value) || 0)); const a = c.vr + c.vw, b = c.cr + c.cw, o = $("pilotmsg");
+  if (!a || !b) { o.textContent = "Enter at least one report of each kind."; return; }
+  const f = $("careful").checked ? (k, n) => Engine.lower(k, n, .025) : (k, n) => k / n, p = f(c.vr, a), g = f(c.cr, b);
+  if (p <= .5 || g <= .5) { o.textContent = "These counts do not show that " + (p <= .5 ? "votes" : "checks") + " are right more than half of the time. Collect a larger pilot."; return; }
+  const put = (id, x) => { $(id).value = String(Math.round(x * 1e4) / 1e4); }; put("s", a / (a + c.vt)); put("q", b / (b + c.ct)); put("p", p); put("g", g); o.textContent = "The entries above now come from your counts."; show();
+});
+/* several kinds of measurement */
+const START = [["Quick judge", 1, .7], ["Second judge", .5, .8], ["Expert", .2, .97], ["Fourth kind", .4, .75], ["Fifth kind", .3, .9]];
+function row(i) {
+  const [title, q, g] = START[i], make = (label, type, value, more) => { const f = document.createElement("input"); Object.assign(f, {type, value, required: true}, more); f.setAttribute("aria-label", "Measurement " + (i + 1) + ", " + label); f.addEventListener("input", several); return f; };
+  $("mg").append(make("name", "text", title, {maxLength: 24}), make("how often it reports", "number", q, {min: .01, max: 1, step: "any"}), make("how often a report is right", "number", g, {min: .501, max: 1, step: "any"}));
+}
+function several() {
+  const f = [...$("mg").querySelectorAll("input")], n = Number($("mn").value), out = ["manswer", "mwhy", "mnum", "mnot"].map($), put = (...t) => out.forEach((o, i) => { o.textContent = t[i] || ""; }); $("madd").disabled = f.length === 15; $("mdel").disabled = f.length === 6;
+  if (![...f, $("mn")].every(x => x.checkValidity() && x.value !== "")) { put("One of the entries is out of range.", "Every kind needs a name, shares lie between 0.01 and 1, reports must be right more than half of the time, and 2 to 8 slots are possible."); return; }
+  const title = f.filter((_, i) => i % 3 === 0).map(x => x.value.trim() || "Unnamed"), list = title.map((_, i) => [Number(f[3 * i + 1].value), Engine.clip(1 - Number(f[3 * i + 2].value))]), v = Engine.menu(list), quote = i => "\u201c" + title[i] + "\u201d", join = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+  const some = v.useful.map(i => list[i]), show = c => join(c.map((x, i) => x ? x + " \u00d7 " + quote(v.useful[i]) : "").filter(Boolean)), fix = Engine.menuFixed(some, n), low = Engine.menuAdaptive(some, n), helps = fix.error - low > 1e-11 * fix.error, more = helps ? Engine.menuReplace(some, n, low) : null, L = quote(v.leader), B = quote(v.best);
+  const rest = list.map((_, i) => i).filter(i => !v.useful.includes(i)), drop = rest.length ? "Never needed: " + join(rest.map(quote)) + ". Another kind, or a toss between two others, tells at least as much." : "";
+  if (v.helps === "never") put(v.useful.length === 1 ? "Use only " + L + ", all at once." : "Use " + L + " once and otherwise " + B + ", all at once.", (v.useful.length === 1 ? L + " points to the better option by the widest margin, and its reports are wrong least often." : L + " always reports, and " + B + " reports often enough.") + " No design does better at any number of slots, so that waiting for results cannot help.", "With " + n + " slots the error is at most " + pc(fix.error) + "%.", drop);
+  else put(more ? (["", "One more slot replaces", "Two more slots replace", "Three more slots replace"][more.more] || more.more + " more slots replace") + " waiting for results." : "With " + many(n, "slot") + ", send everything at once.",
+    (v.helps === "any" ? L + " points to the better option by the widest margin, but it can stay silent, and " + B + " is wrong less often. Waiting for results then helps at every number of slots from two." : v.helps === "even2" ? L + " always reports, " + B + " is wrong least often, and at least one more kind matters. Waiting for results then helps at every even number of slots." : L + " always reports, and " + B + " is wrong less often but reports too rarely. Waiting for results then helps at every even number of slots from four."),
+    "With " + n + " slots, the best schedule sent at once is " + show(fix.counts) + ", with an error of at most " + pc(fix.error) + "%." + (more ? " A design that reacts to every result lowers it to " + pc(low) + "%. With " + (n + more.more) + " slots sent at once, " + show(more.counts) + ", it is " + pc(more.error) + "%." : " Reacting to results does not lower it at this number of slots."), drop);
+}
+$("mg").innerHTML = '<span></span><span class="head">Reports</span><span class="head">Right</span>'; for (let i = 0; i < 3; i++) row(i);
+$("madd").addEventListener("click", () => { row($("mg").querySelectorAll("input").length / 3); several(); });
+$("mdel").addEventListener("click", () => { const f = $("mg").querySelectorAll("input"); [...f].slice(-3).forEach(x => x.remove()); several(); });
+$("mn").addEventListener("input", several); several();
+for (const k of ["s", "q", "p", "g", "n", "m"]) $(k).addEventListener("input", show);
+$("z").addEventListener("input", free);
+for (const k of ["left", "nv", "nc"]) $(k).addEventListener("input", next);
+show();
+</script>
+</body>
+</html>

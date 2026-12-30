@@ -1,0 +1,157 @@
+{
+ "calibration": {
+  "p_hat": 0.5907108706845211,
+  "e_bar": 0.2437288023775858,
+  "q": 0.2,
+  "dev_power_sd_pp": 6.526412682887176e-15,
+  "projected_half_width_pp": 5.222217768474712e-16,
+  "n_test": 600,
+  "dev_power_mean_pp": 1.457167719820518e-15,
+  "seconds": 2.56,
+  "core_sha256": "03f94f882b6042e1aaae90521eac6fc81156647775bf1e91ad3f1b9ecd279e8b"
+ },
+ "n_tasks": 600,
+ "mme_pp": 0.5,
+ "by_n": {
+  "4": {
+   "mean_fixed_minus_adapt_pp": 1.7994864857466078e-15,
+   "ci95": [
+    1.313763912473102e-15,
+    2.2805831297508425e-15
+   ],
+   "decision": "positive, below MME",
+   "adapt_wins": 0,
+   "ties": 600,
+   "adapt_losses": 0,
+   "max_gain_pp": 2.220446049250313e-14,
+   "min_gain_pp": -1.6653345369377348e-14,
+   "mean_err_pct": {
+    "ADAPT": 28.313612879621967,
+    "FIXED": 28.313612879621964,
+    "GREEDY": 28.33646513757771,
+    "ALL_N": 32.771257547212834,
+    "ALL_E": 31.26144310265308
+   },
+   "mean_greedy_minus_adapt_pp": 0.022852257955746802,
+   "mean_adapt_minus_oracle_pp": 0.011567822830125207,
+   "kfix": 3
+  },
+  "6": {
+   "mean_fixed_minus_adapt_pp": 1.7509142284192574e-15,
+   "ci95": [
+    1.286008336857473e-15,
+    2.2227590138849487e-15
+   ],
+   "decision": "positive, below MME",
+   "adapt_wins": 0,
+   "ties": 600,
+   "adapt_losses": 0,
+   "max_gain_pp": 2.220446049250313e-14,
+   "min_gain_pp": -2.220446049250313e-14,
+   "mean_err_pct": {
+    "ADAPT": 23.87555457388967,
+    "FIXED": 23.87555457388967,
+    "GREEDY": 23.960930808679638,
+    "ALL_N": 28.907125663045818,
+    "ALL_E": 25.986777517069125
+   },
+   "mean_greedy_minus_adapt_pp": 0.08537623478996904,
+   "mean_adapt_minus_oracle_pp": 0.009717086686868083,
+   "kfix": 5
+  },
+  "8": {
+   "mean_fixed_minus_adapt_pp": 1.5774418808215767e-15,
+   "ci95": [
+    1.098600377336112e-15,
+    2.051599630921904e-15
+   ],
+   "decision": "positive, below MME",
+   "adapt_wins": 0,
+   "ties": 600,
+   "adapt_losses": 0,
+   "max_gain_pp": 1.942890293094024e-14,
+   "min_gain_pp": -1.6653345369377348e-14,
+   "mean_err_pct": {
+    "ADAPT": 20.460290875269145,
+    "FIXED": 20.460290875269145,
+    "GREEDY": 20.63394325520626,
+    "ALL_N": 25.884870250699134,
+    "ALL_E": 22.04999990706243
+   },
+   "mean_greedy_minus_adapt_pp": 0.17365237993711263,
+   "mean_adapt_minus_oracle_pp": 0.006672141850639945,
+   "kfix": 7
+  },
+  "12": {
+   "mean_fixed_minus_adapt_pp": 1.194646233789361e-15,
+   "ci95": [
+    7.239579306409875e-16,
+    1.6699604662070062e-15
+   ],
+   "decision": "positive, below MME",
+   "adapt_wins": 0,
+   "ties": 600,
+   "adapt_losses": 0,
+   "max_gain_pp": 1.942890293094024e-14,
+   "min_gain_pp": -1.942890293094024e-14,
+   "mean_err_pct": {
+    "ADAPT": 15.516285223645559,
+    "FIXED": 15.516285223645562,
+    "GREEDY": 15.898625686613377,
+    "ALL_N": 21.298042252821116,
+    "ALL_E": 16.519495323939974
+   },
+   "mean_greedy_minus_adapt_pp": 0.3823404629678165,
+   "mean_adapt_minus_oracle_pp": 0.0031446083993702722,
+   "kfix": 11
+  }
+ },
+ "primary": {
+  "n": 8,
+  "mean_fixed_minus_adapt_pp": 1.5774418808215767e-15,
+  "ci95": [
+   1.098600377336112e-15,
+   2.051599630921904e-15
+  ],
+  "decision": "positive, below MME",
+  "adapt_wins": 0,
+  "ties": 600,
+  "adapt_losses": 0,
+  "max_gain_pp": 1.942890293094024e-14,
+  "min_gain_pp": -1.6653345369377348e-14,
+  "mean_err_pct": {
+   "ADAPT": 20.460290875269145,
+   "FIXED": 20.460290875269145,
+   "GREEDY": 20.63394325520626,
+   "ALL_N": 25.884870250699134,
+   "ALL_E": 22.04999990706243
+  },
+  "mean_greedy_minus_adapt_pp": 0.17365237993711263,
+  "mean_adapt_minus_oracle_pp": 0.006672141850639945,
+  "kfix": 7
+ },
+ "regimes": {
+  "N_dominates": 0,
+  "E_dominates": 0,
+  "neither": 600
+ },
+ "ceiling_violations": 51,
+ "in_class": 546,
+ "secondary_in_class_1": {
+  "n_tasks": 546,
+  "mean_pp": 1.5911163310790935e-15,
+  "ci95": [
+   1.0903976134711359e-15,
+   2.1070853649593746e-15
+  ]
+ },
+ "secondary_in_class_0": {
+  "n_tasks": 54,
+  "mean_pp": 1.4391779948844623e-15,
+  "ci95": [
+   -4.1119371282413205e-16,
+   3.2895497025930564e-15
+  ]
+ },
+ "seconds": 28.76
+}

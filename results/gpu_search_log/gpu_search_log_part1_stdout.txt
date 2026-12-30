@@ -1,0 +1,119 @@
+{"part": 1, "nparts": 2, "tset": [1500, 400], "device": "cuda", "torch": "2.11.0+cu130", "cuda": "13.0", "gpu": "Tesla T4", "python": "3.13.16", "platform": "Linux-6.18.55+-x86_64-with-glibc2.39", "budget_s": 38623.2972202301, "batch": {"400": 64, "1500": 4}, "skip": 0, "rel_tol": 1e-10, "exact_t": 20, "rows_selected": 58265, "rows_selected_by_T": {"1500": 1124, "400": 57141}, "crc_match_selected": 58265}
+self-check ok: True [{"e": 1.106194382758754e-09, "T": 84, "device": "cuda", "cells": 7056, "zero": 3486, "float_underflow_cells": 38, "max_abs_diff": 7.702231525643331e-16, "ok": true}]
+controls flagged 32/32, exactly confirmed 32
+rows 80/58265 flags 0 elapsed 740s
+rows 160/58265 flags 0 elapsed 1457s
+rows 240/58265 flags 0 elapsed 2174s
+rows 320/58265 flags 0 elapsed 2892s
+rows 400/58265 flags 0 elapsed 3608s
+rows 480/58265 flags 0 elapsed 4324s
+rows 560/58265 flags 0 elapsed 5042s
+rows 640/58265 flags 0 elapsed 5759s
+rows 720/58265 flags 0 elapsed 6476s
+rows 800/58265 flags 0 elapsed 7193s
+rows 880/58265 flags 0 elapsed 7911s
+rows 960/58265 flags 0 elapsed 8628s
+rows 1040/58265 flags 0 elapsed 9345s
+rows 1120/58265 flags 0 elapsed 10061s
+rows 1316/58265 flags 0 elapsed 10132s
+rows 2596/58265 flags 0 elapsed 10366s
+rows 3876/58265 flags 0 elapsed 10600s
+rows 5156/58265 flags 0 elapsed 10834s
+rows 6436/58265 flags 0 elapsed 11069s
+rows 7716/58265 flags 0 elapsed 11303s
+rows 8996/58265 flags 0 elapsed 11537s
+rows 10276/58265 flags 0 elapsed 11772s
+rows 11556/58265 flags 0 elapsed 12006s
+rows 12836/58265 flags 0 elapsed 12240s
+rows 14116/58265 flags 0 elapsed 12474s
+rows 15396/58265 flags 0 elapsed 12709s
+rows 16676/58265 flags 0 elapsed 12943s
+rows 17956/58265 flags 0 elapsed 13177s
+rows 19236/58265 flags 0 elapsed 13412s
+rows 20516/58265 flags 0 elapsed 13646s
+rows 21796/58265 flags 0 elapsed 13880s
+rows 23076/58265 flags 0 elapsed 14114s
+rows 24356/58265 flags 0 elapsed 14349s
+rows 25636/58265 flags 0 elapsed 14583s
+rows 26916/58265 flags 0 elapsed 14818s
+rows 28196/58265 flags 0 elapsed 15052s
+rows 29476/58265 flags 0 elapsed 15287s
+rows 30756/58265 flags 0 elapsed 15521s
+rows 32036/58265 flags 0 elapsed 15756s
+rows 33316/58265 flags 0 elapsed 15990s
+rows 34596/58265 flags 0 elapsed 16224s
+rows 35876/58265 flags 0 elapsed 16458s
+rows 37156/58265 flags 0 elapsed 16693s
+rows 38436/58265 flags 0 elapsed 16927s
+rows 39716/58265 flags 0 elapsed 17162s
+rows 40996/58265 flags 0 elapsed 17396s
+rows 42276/58265 flags 0 elapsed 17631s
+rows 43556/58265 flags 0 elapsed 17866s
+rows 44836/58265 flags 0 elapsed 18100s
+rows 46116/58265 flags 0 elapsed 18335s
+rows 47396/58265 flags 0 elapsed 18569s
+rows 48676/58265 flags 0 elapsed 18804s
+rows 49956/58265 flags 0 elapsed 19038s
+rows 51236/58265 flags 0 elapsed 19273s
+rows 52516/58265 flags 0 elapsed 19507s
+rows 53796/58265 flags 0 elapsed 19741s
+rows 55076/58265 flags 0 elapsed 19975s
+rows 56356/58265 flags 0 elapsed 20210s
+rows 57636/58265 flags 0 elapsed 20444s
+{
+ "part": 1,
+ "nparts": 2,
+ "tset": [
+  1500,
+  400
+ ],
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "Tesla T4",
+ "python": "3.13.16",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "budget_s": 38623.2972202301,
+ "batch": {
+  "400": 64,
+  "1500": 4
+ },
+ "skip": 0,
+ "rel_tol": 1e-10,
+ "exact_t": 20,
+ "rows_selected": 58265,
+ "rows_selected_by_T": {
+  "1500": 1124,
+  "400": 57141
+ },
+ "crc_match_selected": 58265,
+ "controls": {
+  "n": 32,
+  "flagged": 32,
+  "exact_confirmed": 32
+ },
+ "draws": 58265,
+ "draws_by_T": {
+  "1500": 1124,
+  "400": 57141
+ },
+ "flags": 0,
+ "exact_counterexamples": 0,
+ "cleared_exactly": 0,
+ "unresolved": 0,
+ "rationalised_fail": 0,
+ "zero_cells": 5823508800,
+ "judged_cells": 5848051200,
+ "checked_cells": 11671560000,
+ "orig_underflow_cells": 0,
+ "worst_rel": 0.0,
+ "min_log_scale": -14930.515100567107,
+ "seconds_by_T": {
+  "1500": 10071.9,
+  "400": 10461.7
+ },
+ "errors": [],
+ "completed": true,
+ "seconds": 20559.1,
+ "gpu_peak_mem_gb": 3.08
+}

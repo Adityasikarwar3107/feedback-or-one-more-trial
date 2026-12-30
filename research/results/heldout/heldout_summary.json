@@ -1,0 +1,35 @@
+{
+ "grid": "heldout_threshold_grid.csv",
+ "rows": 50784,
+ "triples": 4232,
+ "grid_sha256": "ddd1fce27942a1f75382899724d414f52d3a864684848b898b7a1572348fb869",
+ "statement_sha256": "e1754460243d8f51742da3778e80411b694cbca660faa7b54fdecdaffe154383",
+ "confusion": {
+  "ABSTAIN|none|strict": 109,
+  "ABSTAIN|none|tie": 1512,
+  "CONJECTURE|tie|tie": 2988,
+  "PROVED|strict|strict": 6986,
+  "PROVED|tie|tie": 39189
+ },
+ "wrong_predictions": 0,
+ "wrong_examples": [],
+ "theoremA_structure_violations": 0,
+ "regimes": {
+  "neither": 14064,
+  "E_dominates": 10776,
+  "N_dominates": 25944
+ },
+ "truth": {
+  "tie": 43689,
+  "strict": 7095
+ },
+ "strict_gap_pp": {
+  "count": 7095,
+  "median": 0.01852707704984945,
+  "max": 1.8863807904451573,
+  "ge_0p1": 1852,
+  "ge_1": 109
+ },
+ "seconds": 625.6,
+ "procs": 1
+}

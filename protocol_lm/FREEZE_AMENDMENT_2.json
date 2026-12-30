@@ -1,0 +1,13 @@
+{
+ "written": "while the data-collection run was still running and before any of its outputs had been opened",
+ "sha256": {
+  "AMENDMENT_2.md": "267286b5e574167f5c986f4550ace2c2917cdd57a348afe1d6711c91774721bb",
+  "silent.py": "61fbbe5574164b657860787b6d6d4d0d04fc50021ff59bf8b8ada392f7dfd427",
+  "silent_analysis.py": "0ff1a2be34e92b2fff13b451a2878192975d99d18810731c5b3c86d1a5513c60",
+  "silent_lm.py": "5d328b20966a163d4eeaa17025af49886ccc1c629d8493173aa7620a77c1881d",
+  "test_silent.py": "6f40ba63ac805af0c5e781e0cda4865e6cc70414ef8c31e664ef94a53af94a8f",
+  "test_silent_lm.py": "03137be9c17408dae45390664d549d592e048f2c9af3dbb486d1cf5009a17394",
+  "../release/kaggle/lm_verdicts/worker_swap.py": "066de21716815b9e48e39aa9c919901591ae3909aa9ea535713607d793079558",
+  "../release/kaggle/build_lm_swap.py": "d328f654fbe8b991dc64b3616c0deb6b1efce258c7b8d4537ab3682aae70c5e3"
+ }
+}

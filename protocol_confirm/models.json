@@ -1,0 +1,22 @@
+[
+ "h2oai/h2o-danube3-4b-chat",
+ "Qwen/Qwen1.5-4B-Chat",
+ "microsoft/Phi-3-mini-4k-instruct",
+ "ibm-granite/granite-4.0-micro",
+ "NousResearch/Hermes-3-Llama-3.2-3B",
+ "stabilityai/stablelm-zephyr-3b",
+ "LiquidAI/LFM2-2.6B",
+ "BSC-LT/salamandra-2b-instruct",
+ "tencent/Hunyuan-1.8B-Instruct",
+ "HuggingFaceTB/SmolLM-1.7B-Instruct",
+ "amd/AMD-OLMo-1B-SFT-DPO",
+ "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+ "tencent/Hunyuan-0.5B-Instruct",
+ "tiiuae/Falcon-H1-0.5B-Instruct",
+ "h2oai/h2o-danube3-500m-chat",
+ "Qwen/Qwen2-0.5B-Instruct",
+ "baidu/ERNIE-4.5-0.3B-PT",
+ "LiquidAI/LFM2-350M",
+ "ibm-granite/granite-4.0-350m",
+ "HuggingFaceTB/SmolLM2-135M-Instruct"
+]

@@ -1,0 +1,22 @@
+{
+ "heldout": {
+  "neither": 1172,
+  "half_vote": 255,
+  "two_thirds_or_C2": 812,
+  "middle_gain": 28,
+  "middle_explicit_tie": 19,
+  "middle_certificate_tie": 58,
+  "uncertified": 0,
+  "errors": 0
+ },
+ "development": {
+  "neither": 666,
+  "half_vote": 153,
+  "two_thirds_or_C2": 448,
+  "middle_gain": 20,
+  "middle_explicit_tie": 10,
+  "middle_certificate_tie": 35,
+  "uncertified": 0,
+  "errors": 0
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "grid": "heldout",
+ "triples": 4232,
+ "tested": 332,
+ "not_certified": 0,
+ "examples": [],
+ "counts": {
+  "C1-C3 fail (feedback helps)": 840,
+  "certified s=1 k=1": 274,
+  "certified s=1 k=2": 5,
+  "certified s=2 k=1": 15,
+  "certified s=2 k=2": 29,
+  "certified s=3 k=1": 9,
+  "dominated": 3060
+ }
+}

@@ -1,0 +1,10 @@
+ceiling offset | class | W* (%) | P at W* (%) | P at W<=21.7% (%)
+-0.0001 | fixed    | 21.60000 | 21.60000 | 20.31509
+-0.0001 | adaptive | 21.59826 | 18.90000 | 18.10684
+        relaxed-budget gain (pp): 2.20825   tight-budget gain in P (pp): 2.70000
++0.0000 | fixed    | 21.60000 | 21.60000 | 20.32660
++0.0000 | adaptive | 21.60000 | 18.90000 | 18.12488
+        relaxed-budget gain (pp): 2.20171   tight-budget gain in P (pp): 2.70000
++0.0001 | fixed    | 21.60000 | 21.60000 | 20.33790
++0.0001 | adaptive | 21.60000 | 21.59998 | 18.14272
+        relaxed-budget gain (pp): 2.19518   tight-budget gain in P (pp): 0.00002

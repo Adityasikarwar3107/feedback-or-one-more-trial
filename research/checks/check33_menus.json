@@ -1,0 +1,118 @@
+{
+ "random": {
+  "draws": 3000,
+  "largest edge can be silent": 618,
+  "3 instruments": 1417,
+  "two trials": 782,
+  "one instrument dominates": 2286,
+  "4 instruments": 635,
+  "2 instruments": 851,
+  "largest edge always reports, feedback helps": 35,
+  "largest edge always reports": 96,
+  "1 instruments": 97
+ },
+ "two": {
+  "draws": 30000,
+  "first trial not the largest edge": 861,
+  "identities": 7983,
+  "largest_gain_pp": 2.8125
+ },
+ "sizes": [
+  {
+   "instruments": 2,
+   "trials": 2,
+   "menus": 616,
+   "evaluated": 616,
+   "median": 0.7000000000000006,
+   "ninetieth": 1.5000000000000013,
+   "largest": 2.5500000000000025,
+   "at_least_one_point": 0.3133116883116883,
+   "relative_median": 0.02233389864325621,
+   "kept_by_last_trial": 1.0
+  },
+  {
+   "instruments": 3,
+   "trials": 2,
+   "menus": 1317,
+   "evaluated": 1317,
+   "median": 0.899999999999998,
+   "ninetieth": 1.6000000000000014,
+   "largest": 2.5500000000000025,
+   "at_least_one_point": 0.42444950645406226,
+   "relative_median": 0.03007518796992468,
+   "kept_by_last_trial": 1.0
+  },
+  {
+   "instruments": 4,
+   "trials": 2,
+   "menus": 1010,
+   "evaluated": 1010,
+   "median": 0.9000000000000008,
+   "ninetieth": 1.6000000000000014,
+   "largest": 2.5500000000000025,
+   "at_least_one_point": 0.45445544554455447,
+   "relative_median": 0.0323160826177767,
+   "kept_by_last_trial": 1.0
+  },
+  {
+   "instruments": 2,
+   "trials": 4,
+   "menus": 616,
+   "evaluated": 616,
+   "median": 0.5883124999999989,
+   "ninetieth": 1.3989787499999962,
+   "largest": 2.6971200000000026,
+   "at_least_one_point": 0.2305194805194805,
+   "relative_median": 0.027762787027418204,
+   "kept_by_last_trial": 0.7352100428648759
+  },
+  {
+   "instruments": 3,
+   "trials": 4,
+   "menus": 1317,
+   "evaluated": 1317,
+   "median": 0.8418199999999987,
+   "ninetieth": 1.687679999999994,
+   "largest": 2.6971200000000026,
+   "at_least_one_point": 0.38648443432042523,
+   "relative_median": 0.041618804509678656,
+   "kept_by_last_trial": 0.7359380238301515
+  },
+  {
+   "instruments": 4,
+   "trials": 4,
+   "menus": 1010,
+   "evaluated": 1010,
+   "median": 0.9956550000000064,
+   "ninetieth": 1.7187020000000008,
+   "largest": 2.6971200000000026,
+   "at_least_one_point": 0.49504950495049505,
+   "relative_median": 0.047903096601457654,
+   "kept_by_last_trial": 0.7268484831915429
+  },
+  {
+   "instruments": 2,
+   "trials": 8,
+   "menus": 616,
+   "evaluated": 616,
+   "median": 0.29832757962206247,
+   "ninetieth": 1.1107232869207473,
+   "largest": 2.878310685678562,
+   "at_least_one_point": 0.11688311688311688,
+   "relative_median": 0.02638207724185474,
+   "kept_by_last_trial": 0.5966670490090052
+  },
+  {
+   "instruments": 3,
+   "trials": 8,
+   "menus": 1317,
+   "evaluated": 1317,
+   "median": 0.48595537741165373,
+   "ninetieth": 1.4198769007152008,
+   "largest": 2.878310685678562,
+   "at_least_one_point": 0.18906605922551253,
+   "relative_median": 0.043823302870642816,
+   "kept_by_last_trial": 0.5882362876843206
+  }
+ ]
+}

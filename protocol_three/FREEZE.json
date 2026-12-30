@@ -1,0 +1,28 @@
+{
+ "note": "after an exploration on the first data (v9_three, version 1) and before any triple of the later data was analysed; only the numbers of these triples had been counted (v9_three_final, version 1)",
+ "sha256": {
+  "protocol_three/PROTOCOL.md": "1211d29632bbd18521f668f68ede10bde6cafefc136bc1296dae96f9f6e37431",
+  "protocol_three/three.py": "8e070243cee3b471a580495798724365c4d050cd7a503e7b4e3822904b6df886",
+  "protocol_three/test_three.py": "47163dd656c4d3ca4c2fa1a0564653b88919edada8717b5fd9cf25692139b682",
+  "protocol_lm/lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "protocol_lm/designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "protocol_lm/population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "protocol_lm/last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "protocol_lm/silent.py": "61fbbe5574164b657860787b6d6d4d0d04fc50021ff59bf8b8ada392f7dfd427",
+  "protocol_lm/silent_analysis.py": "0ff1a2be34e92b2fff13b451a2878192975d99d18810731c5b3c86d1a5513c60",
+  "protocol_human/human_ties.py": "30325c10c64076e4fc038f7351c2ab497a7ec479151e1bad981579b615220e8f",
+  "protocol_human/human_verdicts.py": "1cb73f624293f8a7212eeda0a2100132387b49f8cb391c5dde2c52f067f1db95"
+ },
+ "inputs": {
+  "human_counts_ties.json": "93979ff899c992700298e6c5a0133da7ebd16125f75a23bb6c6c17f41e84551e",
+  "config_ties.json": "618a10e81928e82765ccf3a31902adb9fbf69584e71fae14d94fd98df50bca28",
+  "confirm.json": "95a132a9bc73c0fb370d7551b8b3838b0f1f8035359b6d06de258561486d314c",
+  "ratings_final.json": "97e7688ccbc9c94b83e6c5c1dacd8bbc275b5a108ee900fc56773bd60a5e8ac6",
+  "arena.json": "4717cd763d189c7469ce4133896f3751414e63d75200ceaa8da32c03ab336900"
+ },
+ "original_sha256": {
+  "protocol_three/three.py": "ef9bb785b79959bad79d95d45a70f043914816ee40497fa19dd7f9032d9a5b72",
+  "protocol_lm/designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4",
+  "protocol_human/human_verdicts.py": "b22ab09072bd5e020f16daf43015c3cef17135d676134800876c14735b49b456"
+ }
+}

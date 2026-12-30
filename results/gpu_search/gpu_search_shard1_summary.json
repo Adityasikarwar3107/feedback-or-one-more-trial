@@ -1,0 +1,224 @@
+{
+ "seed": "0x1352964",
+ "shard": 1,
+ "nshards": 2,
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "Tesla T4",
+ "python": "3.13.16",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "budget_s": 20993.245020389557,
+ "t_main": 400,
+ "b_main": 128,
+ "t_deep": 1500,
+ "b_deep": 8,
+ "deep_every": 8,
+ "exact_t": 20,
+ "rel_tol": 1e-10,
+ "self_check": {
+  "ok": true,
+  "T24": {
+   "ok": true,
+   "T": 24,
+   "rows": [
+    {
+     "kind": "random",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "random",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "random",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "random",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "boundary",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "boundary",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "c3band",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "c3band",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.01823804720076082,
+     "worst_ref": -0.01823804720076082,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.0018802752640716463,
+     "worst_ref": -0.0018802752640716463,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.037390862416245084,
+     "worst_ref": -0.037390862416245084,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.018321159446825674,
+     "worst_ref": -0.018321159446825674,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.0018144404152399456,
+     "worst_ref": -0.0018144404152399456,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.005358626636320776,
+     "worst_ref": -0.005358626636320776,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.031962191603566704,
+     "worst_ref": -0.031962191603566704,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.28340141747354103,
+     "worst_ref": -0.28340141747354114,
+     "t_gpu": 4,
+     "t_ref": 4,
+     "agree": true
+    }
+   ]
+  },
+  "T64": {
+   "ok": true,
+   "T": 64,
+   "rows": [
+    {
+     "kind": "boundary",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "c3band",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "random",
+     "worst_gpu": 0.0,
+     "worst_ref": 0.0,
+     "t_gpu": 1,
+     "t_ref": 1,
+     "agree": true
+    },
+    {
+     "kind": "control",
+     "worst_gpu": -0.0833635355625777,
+     "worst_ref": -0.0833635355625777,
+     "t_gpu": 2,
+     "t_ref": 2,
+     "agree": true
+    }
+   ]
+  }
+ },
+ "controls": {
+  "n": 32,
+  "flagged": 32,
+  "exact_confirmed": 32
+ },
+ "draws": 127720,
+ "draws_by_T": {
+  "400": 126592,
+  "1500": 1128
+ },
+ "draws_by_kind": {
+  "boundary": 44372,
+  "random": 57783,
+  "c3band": 25565
+ },
+ "flags": 0,
+ "exact_counterexamples": 0,
+ "cleared_exactly": 0,
+ "unresolved": 0,
+ "rationalised_fail": 0,
+ "underflow_cells": 571458624,
+ "structural_zero_cells": 11370195600,
+ "checked_cells": 22792720000,
+ "worst_rel": 0.0,
+ "seconds_by_T": {
+  "400": 14199.48,
+  "1500": 6713.44
+ },
+ "errors": [],
+ "seconds": 20979.0
+}

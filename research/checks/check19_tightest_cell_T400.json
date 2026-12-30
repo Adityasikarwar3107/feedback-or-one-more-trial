@@ -1,0 +1,23 @@
+{
+ "T": 400,
+ "draws": 300,
+ "judged_cells": 24060000,
+ "negative_cells": 0,
+ "tightest_cell": {
+  "random": {
+   "C1": 89,
+   "C2": 11
+  },
+  "boundary": {
+   "C1": 74,
+   "C3": 12,
+   "C2": 14
+  },
+  "c3band": {
+   "C3": 71,
+   "C1": 29
+  }
+ },
+ "other_cells": [],
+ "n_other": 0
+}

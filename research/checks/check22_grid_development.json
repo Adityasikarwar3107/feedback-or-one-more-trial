@@ -1,0 +1,16 @@
+{
+ "grid": "development",
+ "triples": 2280,
+ "tested": 198,
+ "not_certified": 0,
+ "examples": [],
+ "counts": {
+  "C1-C3 fail (feedback helps)": 468,
+  "certified s=1 k=1": 163,
+  "certified s=1 k=2": 3,
+  "certified s=2 k=1": 10,
+  "certified s=2 k=2": 15,
+  "certified s=3 k=1": 7,
+  "dominated": 1614
+ }
+}

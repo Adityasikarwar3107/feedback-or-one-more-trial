@@ -1,0 +1,33 @@
+{
+ "grid": "dev_slice_for_evaluator_test.csv",
+ "rows": 348,
+ "triples": 29,
+ "grid_sha256": "1b0a70c0a873111ace20f9501882c751c3adefce44942905a24518f52d2bf2ee",
+ "statement_sha256": "e1754460243d8f51742da3778e80411b694cbca660faa7b54fdecdaffe154383",
+ "confusion": {
+  "ABSTAIN|none|strict": 5,
+  "ABSTAIN|none|tie": 28,
+  "CONJECTURE|tie|tie": 72,
+  "PROVED|strict|strict": 180,
+  "PROVED|tie|tie": 63
+ },
+ "wrong_predictions": 0,
+ "wrong_examples": [],
+ "theoremA_structure_violations": 0,
+ "regimes": {
+  "neither": 348
+ },
+ "truth": {
+  "tie": 163,
+  "strict": 185
+ },
+ "strict_gap_pp": {
+  "count": 185,
+  "median": 0.023655375726567385,
+  "max": 1.836156597056538,
+  "ge_0p1": 44,
+  "ge_1": 9
+ },
+ "seconds": 3.4,
+ "procs": 1
+}

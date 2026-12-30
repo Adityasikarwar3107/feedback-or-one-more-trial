@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.11
+sympy>=1.12
+matplotlib>=3.8
+# optional, for the GPU notebooks in release/kaggle/notebooks and for checks 15, 16 and 20 (a CPU build suffices):
+# torch>=2.0

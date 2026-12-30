@@ -1,0 +1,6 @@
+{
+ "note": "hash of the deviation note, made before any output was analysed",
+ "sha256": {
+  "DEVIATION_1.md": "c2e3c172b2f6b1c68a5e9c2c5d7fcc65606103438b82ecd9c3616e92e1f625da"
+ }
+}

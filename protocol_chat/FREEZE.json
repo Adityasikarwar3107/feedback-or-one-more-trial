@@ -1,0 +1,18 @@
+{
+ "state": "no row of the data set read",
+ "sha256": {
+  "PROTOCOL.md": "861ea2fa840c6c4ce72afb1f66879dd8472a827dfb6d0cdbd8a3852f94c4d2e2",
+  "chat.py": "d38229654343c0a282efbb9e7a6effe4be169bc834390c9846ca79fa11f321e2",
+  "test_chat.py": "a270f46d1a5919c2b8d9c0f5605c0530c734f783fe8056d0cae450bc96454495",
+  "confirm.py": "8f6d39dec380a7badc7750df5b4997c7ce770c4bc7384e4426d63a71742a13de",
+  "lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "silent.py": "61fbbe5574164b657860787b6d6d4d0d04fc50021ff59bf8b8ada392f7dfd427",
+  "silent_analysis.py": "0ff1a2be34e92b2fff13b451a2878192975d99d18810731c5b3c86d1a5513c60"
+ },
+ "original_sha256": {
+  "designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4"
+ }
+}

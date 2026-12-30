@@ -1,0 +1,15 @@
+{
+ "written": "before any output of the data-collection run existed (both notebooks were still queued)",
+ "sha256": {
+  "PROTOCOL.md": "11479da0924cb2d4408f3501f97805bada8e91476385a0a54aa83106122ae5ed",
+  "lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "choose.py": "d43f6b7fa8c0eeb8b16daf9affe27f50928a4baab9d5bfcd534c88db147d1063",
+  "stage_dev.py": "de97589d9ce45b4c6c98a450acfe2a1e5fbc29a4e504522bf6afec5c3e49ec8e",
+  "stage_heldout.py": "fb8c8be7d674c9f1f49b707036d9c7143de460a75444b27b2e317e17aaa87467"
+ },
+ "original_sha256": {
+  "designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4"
+ }
+}

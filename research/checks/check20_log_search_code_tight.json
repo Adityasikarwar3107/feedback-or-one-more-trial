@@ -1,0 +1,19 @@
+{
+ "which": "tight",
+ "kind": "c3band",
+ "p": 0.9689016042848713,
+ "q": 0.7250622335287557,
+ "e": 0.001079388639284279,
+ "T": 400,
+ "min_log_scale_kaggle": -1427.2318596766604,
+ "zero_cells": 79800,
+ "judged_cells": 80200,
+ "zero_differences": 0,
+ "sign_differences": 0,
+ "negative_cells": 0,
+ "smallest_rel": 6.296838604107696e-10,
+ "max_abs_diff_rel": 2.8275992658421956e-16,
+ "torch": "2.14.0+cpu",
+ "seconds": 26.0,
+ "ok": true
+}

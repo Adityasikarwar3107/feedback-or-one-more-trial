@@ -1,0 +1,32 @@
+{
+ "note": "before long_runs.py final and unequal_costs.py final were run; no learned design with more than 24 slots and no design with different prices had been applied to the new models or to the later translations",
+ "sha256": {
+  "protocol_long/PROTOCOL.md": "09d279369f6b3984be564203020f1829360c8b0a80843808b159bdbea0a652d2",
+  "protocol_long/long_runs.py": "26ad57b95eafc51cee8e15bd52de413cbd559b7002c0ab2825836ffc22d36184",
+  "protocol_long/test_long_runs.py": "d8f4e532462d3cfbedc71da5fa592905a87958f989a54f78e5d60d2ac886ebc2",
+  "protocol_long/unequal_costs.py": "fc9c81a05ecafb099c3c77cfcd70dae4eb750dada28f5fc48a365f99c068ca2e",
+  "protocol_long/test_unequal_costs.py": "12d005f738637a6670b5272469274a8a63ee2ff87bb206d760a6c61da749df24",
+  "protocol_stopping/stopping.py": "11546796a77935700fa6d94c0c35a7ea92da3ac8c1ee4befb80d37aba9f9fbe0",
+  "protocol_stopping/test_stopping.py": "eb6b5f15ce3e37a023c999dc7d421b0b65770bd9b9630990b0ffd73733f37027",
+  "protocol_lm/lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "protocol_lm/designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "protocol_lm/population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "protocol_lm/last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "protocol_lm/silent.py": "61fbbe5574164b657860787b6d6d4d0d04fc50021ff59bf8b8ada392f7dfd427",
+  "protocol_lm/silent_analysis.py": "0ff1a2be34e92b2fff13b451a2878192975d99d18810731c5b3c86d1a5513c60",
+  "protocol_confirm/confirm.py": "8f6d39dec380a7badc7750df5b4997c7ce770c4bc7384e4426d63a71742a13de",
+  "protocol_human/human_ties.py": "30325c10c64076e4fc038f7351c2ab497a7ec479151e1bad981579b615220e8f",
+  "protocol_human/human_verdicts.py": "1cb73f624293f8a7212eeda0a2100132387b49f8cb391c5dde2c52f067f1db95"
+ },
+ "inputs": {
+  "config_ties.json": "618a10e81928e82765ccf3a31902adb9fbf69584e71fae14d94fd98df50bca28",
+  "human_counts_ties.json": "93979ff899c992700298e6c5a0133da7ebd16125f75a23bb6c6c17f41e84551e",
+  "confirm.json": "95a132a9bc73c0fb370d7551b8b3838b0f1f8035359b6d06de258561486d314c",
+  "ratings_final.json": "97e7688ccbc9c94b83e6c5c1dacd8bbc275b5a108ee900fc56773bd60a5e8ac6"
+ },
+ "original_sha256": {
+  "protocol_stopping/stopping.py": "3d79c333678b649ae59368381950925fee33934ebf927f88baab103664f1cd65",
+  "protocol_lm/designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4",
+  "protocol_human/human_verdicts.py": "b22ab09072bd5e020f16daf43015c3cef17135d676134800876c14735b49b456"
+ }
+}

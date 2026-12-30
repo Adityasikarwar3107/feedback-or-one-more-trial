@@ -1,0 +1,18 @@
+strict held-out rows with n<=11, by n: saves 0 / >=1 / >=2 trials
+  n= 3 strict  207 | 0:  207 | >=1:    0 | >=2:   0
+  n= 4 strict  840 | 0:  840 | >=1:    0 | >=2:   0
+  n= 5 strict  387 | 0:  387 | >=1:    0 | >=2:   0
+  n= 6 strict  840 | 0:  840 | >=1:    0 | >=2:   0
+  n= 7 strict  480 | 0:  472 | >=1:    8 | >=2:   0
+  n= 8 strict  840 | 0:  833 | >=1:    7 | >=2:   0
+  n= 9 strict  589 | 0:  574 | >=1:   15 | >=2:   0
+  n=10 strict  840 | 0:  828 | >=1:   12 | >=2:   0
+  n=11 strict  607 | 0:  589 | >=1:   18 | >=2:   0
+total strict rows n<=11: 5630; save >=1 trial: 60 (1.1%); >=2 trials: 0
+largest-gain rows that save trials (gain pp, triple, n, trials saved):
+  1.886 ('9/14', '2/23', '1/47') n=7 saves>=1
+  1.775 ('9/14', '2/23', '2/47') n=9 saves>=1
+  1.768 ('9/14', '2/23', '1/47') n=9 saves>=1
+  1.730 ('9/14', '2/23', '1/47') n=8 saves>=1
+  1.716 ('9/14', '2/23', '2/47') n=11 saves>=1
+  1.668 ('9/14', '2/23', '2/47') n=7 saves>=1

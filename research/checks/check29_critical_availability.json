@@ -1,0 +1,45 @@
+{
+ "forms": {
+  "h>=2": 1574,
+  "h<2, H>=1-c": 1100,
+  "h<2, H<1-c": 1326
+ },
+ "closed": {
+  "checks": 12000,
+  "wrong": 0,
+  "binding": {
+   "C1": 2709,
+   "C3": 95,
+   "C2": 196
+  }
+ },
+ "grid": {
+  "triples": 1172,
+  "never": 332,
+  "gain": 840,
+  "comparisons": 14064,
+  "undecided": 1621,
+  "undecided_strict": 109,
+  "n0": {
+   "1": 207,
+   "3": 180,
+   "5": 93,
+   "13": 215,
+   "9": 18,
+   "7": 109,
+   "11": 18
+  }
+ },
+ "bellman": {
+  "triples": 400,
+  "below": 208,
+  "comparisons": 3200,
+  "gains": 1385
+ },
+ "onestate": {
+  "heldout": 840,
+  "random": 150,
+  "comparisons": 6090,
+  "differences": 0
+ }
+}

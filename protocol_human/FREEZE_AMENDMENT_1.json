@@ -1,0 +1,19 @@
+{
+ "state": "post hoc: after the first analysis of these ratings; no tie had been counted",
+ "sha256": {
+  "AMENDMENT_1.md": "3191f6abb29727e475598778ff581fdf02eb71368165b669323b603a8fcfd3bc",
+  "human_verdicts.py": "1cb73f624293f8a7212eeda0a2100132387b49f8cb391c5dde2c52f067f1db95",
+  "human_ties.py": "30325c10c64076e4fc038f7351c2ab497a7ec479151e1bad981579b615220e8f",
+  "test_human_ties.py": "2aefcf9858610a358e3b791ceb37061b1e5936c91f23023bd3a84e0e15e4e107",
+  "lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "silent.py": "61fbbe5574164b657860787b6d6d4d0d04fc50021ff59bf8b8ada392f7dfd427",
+  "silent_analysis.py": "0ff1a2be34e92b2fff13b451a2878192975d99d18810731c5b3c86d1a5513c60"
+ },
+ "original_sha256": {
+  "human_verdicts.py": "b22ab09072bd5e020f16daf43015c3cef17135d676134800876c14735b49b456",
+  "designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4"
+ }
+}

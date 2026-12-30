@@ -1,0 +1,164 @@
+{"seed": "0x1352964", "shard": 0, "nshards": 2, "device": "cuda", "torch": "2.11.0+cu130", "cuda": "13.0", "gpu": "Tesla T4", "python": "3.13.16", "platform": "Linux-6.18.55+-x86_64-with-glibc2.39", "budget_s": 20993.245020389557, "t_main": 400, "b_main": 128, "t_deep": 1500, "b_deep": 8, "deep_every": 8, "exact_t": 20, "rel_tol": 1e-10}
+self-check ok: True
+controls flagged 32/32, exactly confirmed 32
+batch 10 draws 1160 flags 0 elapsed 182s
+batch 20 draws 2320 flags 0 elapsed 361s
+batch 30 draws 3480 flags 0 elapsed 540s
+batch 40 draws 4520 flags 0 elapsed 752s
+batch 50 draws 5680 flags 0 elapsed 931s
+batch 60 draws 6840 flags 0 elapsed 1109s
+batch 70 draws 8000 flags 0 elapsed 1288s
+batch 80 draws 9040 flags 0 elapsed 1500s
+batch 90 draws 10200 flags 0 elapsed 1679s
+batch 100 draws 11360 flags 0 elapsed 1857s
+batch 110 draws 12520 flags 0 elapsed 2036s
+batch 120 draws 13560 flags 0 elapsed 2248s
+batch 130 draws 14720 flags 0 elapsed 2426s
+batch 140 draws 15880 flags 0 elapsed 2605s
+batch 150 draws 17040 flags 0 elapsed 2783s
+batch 160 draws 18080 flags 0 elapsed 2995s
+batch 170 draws 19240 flags 0 elapsed 3174s
+batch 180 draws 20400 flags 0 elapsed 3353s
+batch 190 draws 21560 flags 0 elapsed 3532s
+batch 200 draws 22600 flags 0 elapsed 3744s
+batch 210 draws 23760 flags 0 elapsed 3922s
+batch 220 draws 24920 flags 0 elapsed 4101s
+batch 230 draws 26080 flags 0 elapsed 4280s
+batch 240 draws 27120 flags 0 elapsed 4491s
+batch 250 draws 28280 flags 0 elapsed 4670s
+batch 260 draws 29440 flags 0 elapsed 4849s
+batch 270 draws 30600 flags 0 elapsed 5028s
+batch 280 draws 31640 flags 0 elapsed 5240s
+batch 290 draws 32800 flags 0 elapsed 5419s
+batch 300 draws 33960 flags 0 elapsed 5598s
+batch 310 draws 35120 flags 0 elapsed 5777s
+batch 320 draws 36160 flags 0 elapsed 5989s
+batch 330 draws 37320 flags 0 elapsed 6167s
+batch 340 draws 38480 flags 0 elapsed 6346s
+batch 350 draws 39640 flags 0 elapsed 6525s
+batch 360 draws 40680 flags 0 elapsed 6736s
+batch 370 draws 41840 flags 0 elapsed 6915s
+batch 380 draws 43000 flags 0 elapsed 7094s
+batch 390 draws 44160 flags 0 elapsed 7272s
+batch 400 draws 45200 flags 0 elapsed 7484s
+batch 410 draws 46360 flags 0 elapsed 7663s
+batch 420 draws 47520 flags 0 elapsed 7842s
+batch 430 draws 48680 flags 0 elapsed 8020s
+batch 440 draws 49720 flags 0 elapsed 8232s
+batch 450 draws 50880 flags 0 elapsed 8411s
+batch 460 draws 52040 flags 0 elapsed 8589s
+batch 470 draws 53200 flags 0 elapsed 8768s
+batch 480 draws 54240 flags 0 elapsed 8980s
+batch 490 draws 55400 flags 0 elapsed 9159s
+batch 500 draws 56560 flags 0 elapsed 9337s
+batch 510 draws 57720 flags 0 elapsed 9516s
+batch 520 draws 58760 flags 0 elapsed 9728s
+batch 530 draws 59920 flags 0 elapsed 9906s
+batch 540 draws 61080 flags 0 elapsed 10085s
+batch 550 draws 62240 flags 0 elapsed 10263s
+batch 560 draws 63280 flags 0 elapsed 10475s
+batch 570 draws 64440 flags 0 elapsed 10654s
+batch 580 draws 65600 flags 0 elapsed 10833s
+batch 590 draws 66760 flags 0 elapsed 11012s
+batch 600 draws 67800 flags 0 elapsed 11224s
+batch 610 draws 68960 flags 0 elapsed 11402s
+batch 620 draws 70120 flags 0 elapsed 11581s
+batch 630 draws 71280 flags 0 elapsed 11759s
+batch 640 draws 72320 flags 0 elapsed 11971s
+batch 650 draws 73480 flags 0 elapsed 12150s
+batch 660 draws 74640 flags 0 elapsed 12329s
+batch 670 draws 75800 flags 0 elapsed 12507s
+batch 680 draws 76840 flags 0 elapsed 12719s
+batch 690 draws 78000 flags 0 elapsed 12898s
+batch 700 draws 79160 flags 0 elapsed 13077s
+batch 710 draws 80320 flags 0 elapsed 13255s
+batch 720 draws 81360 flags 0 elapsed 13467s
+batch 730 draws 82520 flags 0 elapsed 13646s
+batch 740 draws 83680 flags 0 elapsed 13825s
+batch 750 draws 84840 flags 0 elapsed 14004s
+batch 760 draws 85880 flags 0 elapsed 14216s
+batch 770 draws 87040 flags 0 elapsed 14395s
+batch 780 draws 88200 flags 0 elapsed 14574s
+batch 790 draws 89360 flags 0 elapsed 14753s
+batch 800 draws 90400 flags 0 elapsed 14965s
+batch 810 draws 91560 flags 0 elapsed 15144s
+batch 820 draws 92720 flags 0 elapsed 15323s
+batch 830 draws 93880 flags 0 elapsed 15502s
+batch 840 draws 94920 flags 0 elapsed 15715s
+batch 850 draws 96080 flags 0 elapsed 15894s
+batch 860 draws 97240 flags 0 elapsed 16072s
+batch 870 draws 98400 flags 0 elapsed 16251s
+batch 880 draws 99440 flags 0 elapsed 16463s
+batch 890 draws 100600 flags 0 elapsed 16642s
+batch 900 draws 101760 flags 0 elapsed 16821s
+batch 910 draws 102920 flags 0 elapsed 17000s
+batch 920 draws 103960 flags 0 elapsed 17212s
+batch 930 draws 105120 flags 0 elapsed 17391s
+batch 940 draws 106280 flags 0 elapsed 17570s
+batch 950 draws 107440 flags 0 elapsed 17748s
+batch 960 draws 108480 flags 0 elapsed 17960s
+batch 970 draws 109640 flags 0 elapsed 18139s
+batch 980 draws 110800 flags 0 elapsed 18318s
+batch 990 draws 111960 flags 0 elapsed 18497s
+batch 1000 draws 113000 flags 0 elapsed 18710s
+batch 1010 draws 114160 flags 0 elapsed 18889s
+batch 1020 draws 115320 flags 0 elapsed 19067s
+batch 1030 draws 116480 flags 0 elapsed 19246s
+batch 1040 draws 117520 flags 0 elapsed 19459s
+batch 1050 draws 118680 flags 0 elapsed 19637s
+batch 1060 draws 119840 flags 0 elapsed 19816s
+batch 1070 draws 121000 flags 0 elapsed 19996s
+batch 1080 draws 122040 flags 0 elapsed 20208s
+batch 1090 draws 123200 flags 0 elapsed 20387s
+batch 1100 draws 124360 flags 0 elapsed 20565s
+batch 1110 draws 125520 flags 0 elapsed 20744s
+batch 1120 draws 126560 flags 0 elapsed 20956s
+{
+ "seed": "0x1352964",
+ "shard": 0,
+ "nshards": 2,
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "Tesla T4",
+ "python": "3.13.16",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "budget_s": 20993.245020389557,
+ "t_main": 400,
+ "b_main": 128,
+ "t_deep": 1500,
+ "b_deep": 8,
+ "deep_every": 8,
+ "exact_t": 20,
+ "rel_tol": 1e-10,
+ "controls": {
+  "n": 32,
+  "flagged": 32,
+  "exact_confirmed": 32
+ },
+ "draws": 126816,
+ "draws_by_T": {
+  "400": 125696,
+  "1500": 1120
+ },
+ "draws_by_kind": {
+  "boundary": 44367,
+  "random": 57249,
+  "c3band": 25200
+ },
+ "flags": 0,
+ "exact_counterexamples": 0,
+ "cleared_exactly": 0,
+ "unresolved": 0,
+ "rationalised_fail": 0,
+ "underflow_cells": 565694274,
+ "structural_zero_cells": 11289700800,
+ "checked_cells": 22631360000,
+ "worst_rel": 0.0,
+ "seconds_by_T": {
+  "400": 14205.7,
+  "1500": 6714.86
+ },
+ "errors": [],
+ "seconds": 20985.4
+}

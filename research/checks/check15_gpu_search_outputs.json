@@ -1,0 +1,97 @@
+{
+ "rows": 254600,
+ "screen_rows": 254536,
+ "control_rows": 64,
+ "duplicate_parameter_rows": 0,
+ "worst_rel_screen": 0.0,
+ "totals": {
+  "underflow": 1137152898,
+  "structural": 22659896400,
+  "checked": 45424080000
+ },
+ "split_by_T": {
+  "400": {
+   "draws": 252288,
+   "draws_with_underflow": 114283,
+   "underflow_cells": 554739922,
+   "checked_cells": 40366080000,
+   "share_of_checked": 0.013742724634148275,
+   "share_of_support": 0.027416907000794563,
+   "per_draw_share_quantiles": {
+    "median": 0.0,
+    "p90": 0.05015,
+    "p99": 0.14240625,
+    "max": 0.19706875
+   },
+   "by_kind": {
+    "boundary": {
+     "draws": 87985,
+     "with_underflow": 44797,
+     "underflow_cells": 240873893
+    },
+    "c3band": {
+     "draws": 50349,
+     "with_underflow": 15788,
+     "underflow_cells": 28375607
+    },
+    "random": {
+     "draws": 113954,
+     "with_underflow": 53698,
+     "underflow_cells": 285490422
+    }
+   }
+  },
+  "1500": {
+   "draws": 2248,
+   "draws_with_underflow": 2247,
+   "underflow_cells": 582412976,
+   "checked_cells": 5058000000,
+   "share_of_checked": 0.11514689126136812,
+   "share_of_support": 0.23014035561899027,
+   "per_draw_share_quantiles": {
+    "median": 0.10782044444444444,
+    "p90": 0.21920266666666666,
+    "p99": 0.2952102222222222,
+    "max": 0.3403031111111111
+   },
+   "by_kind": {
+    "boundary": {
+     "draws": 754,
+     "with_underflow": 753,
+     "underflow_cells": 208630174
+    },
+    "c3band": {
+     "draws": 416,
+     "with_underflow": 416,
+     "underflow_cells": 87794634
+    },
+    "random": {
+     "draws": 1078,
+     "with_underflow": 1078,
+     "underflow_cells": 285988168
+    }
+   }
+  }
+ },
+ "draws_with_underflow_by_e": {
+  "e>=0.15": [
+   94407,
+   2798
+  ],
+  "e<0.01": [
+   55026,
+   55026
+  ],
+  "e<0.15": [
+   55677,
+   12943
+  ],
+  "e<0.05": [
+   49426,
+   45763
+  ]
+ },
+ "rerun_draws": 116530,
+ "rerun_cells": 23341030000,
+ "failures": []
+}

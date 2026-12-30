@@ -1,0 +1,120 @@
+{
+ "self_check": {
+  "ok": true,
+  "mp": [
+   {
+    "e": 1.106194382758754e-09,
+    "T": 84,
+    "device": "cpu",
+    "cells": 7056,
+    "zero": 3486,
+    "float_underflow_cells": 38,
+    "max_abs_diff": 7.702231525643331e-16,
+    "ok": true
+   }
+  ],
+  "float_ok": true,
+  "n_float": 12
+ },
+ "mp_more": [
+  {
+   "e": 0.002082881398069029,
+   "T": 40,
+   "cells": 1600,
+   "zero": 780,
+   "float_underflow": 0,
+   "max_abs_diff": 4.0766001685454967e-16,
+   "zero_pattern_equal": true,
+   "mp_negative_cells": 0
+  },
+  {
+   "e": 0.011506859975951458,
+   "T": 40,
+   "cells": 1600,
+   "zero": 780,
+   "float_underflow": 0,
+   "max_abs_diff": 5.898059818321144e-17,
+   "zero_pattern_equal": true,
+   "mp_negative_cells": 0
+  },
+  {
+   "e": 0.09744949417649316,
+   "T": 40,
+   "cells": 1600,
+   "zero": 780,
+   "float_underflow": 0,
+   "max_abs_diff": 5.2306035262078545e-16,
+   "zero_pattern_equal": true,
+   "mp_negative_cells": 0
+  },
+  {
+   "e": 1.2945988530996618e-09,
+   "T": 84,
+   "cells": 7056,
+   "zero": 3486,
+   "float_underflow": 36,
+   "max_abs_diff": 1.474514954580286e-16,
+   "zero_pattern_equal": true,
+   "mp_negative_cells": 0
+  },
+  {
+   "e": 1.3160156580602535e-09,
+   "T": 84,
+   "cells": 7056,
+   "zero": 3486,
+   "float_underflow": 36,
+   "max_abs_diff": 2.1620685385255467e-16,
+   "zero_pattern_equal": true,
+   "mp_negative_cells": 0
+  },
+  {
+   "e": 1.4367821472535014e-09,
+   "T": 84,
+   "cells": 7056,
+   "zero": 3486,
+   "float_underflow": 36,
+   "max_abs_diff": 1.3877787807814457e-17,
+   "zero_pattern_equal": true,
+   "mp_negative_cells": 0
+  }
+ ],
+ "exact_pattern": [
+  {
+   "p": "638633/726539",
+   "q": "343281056185/718236882547",
+   "e": "1668660225285/801130696559084",
+   "T": 14,
+   "sign_and_zero_agree": true
+  },
+  {
+   "p": "39089/54074",
+   "q": "164456717507/735951141053",
+   "e": "5223686160265/453962781434913",
+   "T": 14,
+   "sign_and_zero_agree": true
+  }
+ ],
+ "T400": {
+  "p": 0.7151405880027173,
+  "q": 0.22991203429637158,
+  "e": 0.005798813407124995,
+  "worst_float": 0.0,
+  "worst_log": 0.0,
+  "flag_log": false,
+  "float_underflow": 5264,
+  "float_structural": 79800,
+  "orig_underflow": 5264,
+  "orig_structural": 79800,
+  "zero_log": 79800,
+  "judged_log": 80200,
+  "judged_plus_zero_equals_T2": true,
+  "originally_judged": 74936,
+  "still_judged": true,
+  "min_log_scale": -1323.6196509016086,
+  "seconds_float": 1.95,
+  "seconds_log": 7.99,
+  "ratio": 4.09
+ },
+ "all_ok": true,
+ "seconds": 127.2
+}

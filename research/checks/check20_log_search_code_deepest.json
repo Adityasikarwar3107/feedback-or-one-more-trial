@@ -1,0 +1,19 @@
+{
+ "which": "deepest",
+ "kind": "boundary",
+ "p": 0.9688947330608937,
+ "q": 0.7384466104867444,
+ "e": 1.106194382758754e-09,
+ "T": 400,
+ "min_log_scale_kaggle": -4181.703185785842,
+ "zero_cells": 79800,
+ "judged_cells": 80200,
+ "zero_differences": 0,
+ "sign_differences": 0,
+ "negative_cells": 0,
+ "smallest_rel": 5.078012864736541e-06,
+ "max_abs_diff_rel": 2.756711078486483e-16,
+ "torch": "2.14.0+cpu",
+ "seconds": 25.7,
+ "ok": true
+}

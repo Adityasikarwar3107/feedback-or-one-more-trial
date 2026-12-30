@@ -1,0 +1,61 @@
+{
+ "by_n": {
+  "3": {
+   "strict": 207,
+   "save0": 207,
+   "save_ge1": 0,
+   "save_ge2": 0
+  },
+  "4": {
+   "strict": 840,
+   "save0": 840,
+   "save_ge1": 0,
+   "save_ge2": 0
+  },
+  "5": {
+   "strict": 387,
+   "save0": 387,
+   "save_ge1": 0,
+   "save_ge2": 0
+  },
+  "6": {
+   "strict": 840,
+   "save0": 840,
+   "save_ge1": 0,
+   "save_ge2": 0
+  },
+  "7": {
+   "strict": 480,
+   "save0": 472,
+   "save_ge1": 8,
+   "save_ge2": 0
+  },
+  "8": {
+   "strict": 840,
+   "save0": 833,
+   "save_ge1": 7,
+   "save_ge2": 0
+  },
+  "9": {
+   "strict": 589,
+   "save0": 574,
+   "save_ge1": 15,
+   "save_ge2": 0
+  },
+  "10": {
+   "strict": 840,
+   "save0": 828,
+   "save_ge1": 12,
+   "save_ge2": 0
+  },
+  "11": {
+   "strict": 607,
+   "save0": 589,
+   "save_ge1": 18,
+   "save_ge2": 0
+  }
+ },
+ "total": 5630,
+ "save_ge1": 60,
+ "save_ge2": 0
+}

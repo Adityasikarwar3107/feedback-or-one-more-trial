@@ -1,0 +1,17 @@
+{
+ "written": "after the development stage (v9_lm_dev, Version 1) and before any held-out file was analysed",
+ "config": "config.json is the output of v9_lm_dev, Version 1; the hash is the one printed in its log. Primary comparison: judge Qwen3-4B, m = 9, 8 slots.",
+ "sha256": {
+  "lm_core.py": "f4ad0c7b1e69956a8f83290b464d6ed82efc7ec73616c03761df0cf46779953a",
+  "designs.py": "a95f53db057ee175b244615b8151a8f9aa1dc7e09d8baf1692e79b6638ae16e3",
+  "population.py": "651440a58fa9e01a29df069f48053791d1ebbd2628f66d5eac1f2f4a790a5db4",
+  "stage_heldout.py": "fb8c8be7d674c9f1f49b707036d9c7143de460a75444b27b2e317e17aaa87467",
+  "last_two.py": "b33244f4264f1c16dd5f76fb1b6319d391535cd3202af3b07abb36791f53d267",
+  "PROTOCOL.md": "11479da0924cb2d4408f3501f97805bada8e91476385a0a54aa83106122ae5ed",
+  "AMENDMENT_1.md": "9d412221cb6a2a8bb581f6a3f3b334a6146964b04228ce78d7c26e4f598e385e",
+  "config.json": "4750171bafe9f7df5fedb95e6629e31b5743bde85229295e7aaebdce6e6b8574"
+ },
+ "original_sha256": {
+  "designs.py": "f24cb7f7432c3e5db4ec9d9ddcf7288892aaa6a6c41748c02eec2d4272e7a9b4"
+ }
+}

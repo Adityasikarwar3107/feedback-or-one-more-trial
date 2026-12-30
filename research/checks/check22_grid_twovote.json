@@ -1,0 +1,16 @@
+{
+ "grid": "twovote",
+ "triples": 360,
+ "tested": 93,
+ "not_certified": 0,
+ "examples": [],
+ "counts": {
+  "C1-C3 fail (feedback helps)": 139,
+  "certified s=1 k=1": 70,
+  "certified s=1 k=2": 3,
+  "certified s=2 k=1": 10,
+  "certified s=2 k=2": 6,
+  "certified s=3 k=1": 4,
+  "dominated": 128
+ }
+}

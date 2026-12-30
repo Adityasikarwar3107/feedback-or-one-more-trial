@@ -1,0 +1,21 @@
+{
+ "mode": "random",
+ "seed": 1,
+ "triples": 22024,
+ "checks": {
+  "B1": 22024,
+  "B2": 8611,
+  "B3": 3831,
+  "B4": 857,
+  "B5": 0
+ },
+ "failures": {
+  "B1": 0,
+  "B2": 0,
+  "B3": 0,
+  "B4": 0,
+  "B5": 0
+ },
+ "ties_predicted_by_half_vote": 0,
+ "strict_predicted_at_low_h": 0
+}

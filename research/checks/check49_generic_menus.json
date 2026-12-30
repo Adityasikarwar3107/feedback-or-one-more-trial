@@ -1,0 +1,85 @@
+{
+ "order": {
+  "pairs": 598,
+  "at_least_as_informative": 397,
+  "garbling_exists_exactly_then": true
+ },
+ "lattice": {
+  "instruments": 200,
+  "every_target_met_from_m_median": 200,
+  "from_m_90_per_cent": 800,
+  "from_m_largest": 6400
+ },
+ "menus": {
+  "two instruments": {
+   "menus": 700,
+   "one_instrument_leads_and_no_gain_at_any_n": 494,
+   "no_leader": 206,
+   "trials_up_to": 24,
+   "feedback_helps_at_every_n_from": {
+    "1 to 2": 38,
+    "3 to 5": 50,
+    "6 to 12": 46,
+    "13 to 24": 46,
+    "no gain yet at N": 26
+   },
+   "median": 7,
+   "relative_gain_at_N_median": 0.003852503323011041,
+   "gain_first_seen_by_the_last_group_at": {
+    "32": 13,
+    "48": 1,
+    "64": 7,
+    "96": 0
+   },
+   "no_gain_at_96_trials": 5
+  },
+  "three instruments": {
+   "menus": 200,
+   "one_instrument_leads_and_no_gain_at_any_n": 106,
+   "no_leader": 94,
+   "trials_up_to": 9,
+   "feedback_helps_at_every_n_from": {
+    "1 to 2": 22,
+    "3 to 5": 29,
+    "6 to 9": 26,
+    "no gain yet at N": 17
+   },
+   "median": 5,
+   "relative_gain_at_N_median": 0.008819290771114655
+  }
+ },
+ "larger": {
+  "6": {
+   "menus_without_a_leader": 15,
+   "last_trial_helps": 15,
+   "median_relative_gain": 0.01298851607820275,
+   "weights_between": [
+    0.24601629664330688,
+    0.7439142362216103
+   ]
+  },
+  "12": {
+   "menus_without_a_leader": 15,
+   "last_trial_helps": 15,
+   "median_relative_gain": 0.014995879346214913,
+   "weights_between": [
+    0.3683320031710673,
+    0.6644696642230055
+   ]
+  },
+  "18": {
+   "menus_without_a_leader": 15,
+   "last_trial_helps": 15,
+   "median_relative_gain": 0.0076393422879861474,
+   "weights_between": [
+    0.29112825836264,
+    0.5640263972188025
+   ]
+  }
+ },
+ "symmetric": {
+  "laws_at_or_above_the_critical_availability": 80,
+  "trials": "2 to 20",
+  "gain_from_the_last_trial": "none"
+ }
+}

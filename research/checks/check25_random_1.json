@@ -1,0 +1,10 @@
+{
+ "seed": 1,
+ "triples": 10989,
+ "c_at_least_two_thirds": 7266,
+ "half_vote": 1914,
+ "failures": {
+  "two_thirds": 0,
+  "half": 0
+ }
+}

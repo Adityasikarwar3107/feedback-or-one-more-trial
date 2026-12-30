@@ -1,0 +1,28 @@
+{
+ "laws": 840,
+ "helps": 840,
+ "enough": {
+  "1": 785,
+  "2": 19,
+  "3": 3,
+  "4": 2
+ },
+ "smallest_possible": 805,
+ "without_certificate": 31,
+ "of_these_ordered": 4,
+ "seen_without_certificate": {
+  "1": 26,
+  "2": 4,
+  "3": 1
+ },
+ "margin": 2.175898571632473e-05,
+ "exact": {
+  "J": 10,
+  "m": 1,
+  "confirmations": [
+   0,
+   1
+  ]
+ },
+ "seconds": 311
+}
